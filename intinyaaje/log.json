@@ -853,7 +853,9 @@
    "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview)",
    "version": "v1",
    "niche": "grass root (permintaan user 27 Nov)",
-   "status": "rendered"
+   "status": "scheduled",
+   "zernio_youtube": "6b0acd00bedebb10bf3caffc",
+   "buffer_facebook": "6b0acd02b793a21e71e3090a"
   },
   {
    "id": "e46-kipas-angin",
@@ -872,7 +874,9 @@
    "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview)",
    "version": "v1",
    "niche": "grass root (permintaan user 27 Nov)",
-   "status": "rendered"
+   "status": "scheduled",
+   "zernio_youtube": "6b0acd01bedebb10bf3cb00d",
+   "buffer_facebook": "6b0acd03c6d7f1e72241621f"
   },
   {
    "id": "e47-kerupuk-melempem",
@@ -891,7 +895,9 @@
    "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview)",
    "version": "v1",
    "niche": "grass root (permintaan user 27 Nov)",
-   "status": "rendered"
+   "status": "scheduled",
+   "zernio_youtube": "6b0acd0198b0c4bdbc802da6",
+   "buffer_facebook": "6b0acd04b793a21e71e30987"
   }
  ],
  "pilots": [
