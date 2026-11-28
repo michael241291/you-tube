@@ -835,6 +835,63 @@
    "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview)",
    "version": "v1",
    "niche": "grass root (permintaan user 27 Nov)"
+  },
+  {
+   "id": "e45-elpiji-bunyi-air",
+   "date": "2026-11-29",
+   "slot": "17:00",
+   "pillar": "rumah/dapur",
+   "topic": "Tabung Elpiji Kok Bunyi Air Kalau Digoyang? 🔥",
+   "angle": "bunyi air = elpiji cair (gas dipadatkan jadi cair), bukan air campuran / sisa gas rusak",
+   "title": "Tabung Elpiji Kok Bunyi Air Kalau Digoyang? 🔥",
+   "music": "penasaran",
+   "style": {
+    "engine": "3D engine3d + foto Pixabay",
+    "card": "tengah atas"
+   },
+   "closing": "jawab-konflik",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview)",
+   "version": "v1",
+   "niche": "grass root (permintaan user 27 Nov)",
+   "status": "rendered"
+  },
+  {
+   "id": "e46-kipas-angin",
+   "date": "2026-11-30",
+   "slot": "11:30",
+   "pillar": "rumah/listrik",
+   "topic": "Kipas Angin Bikin Kamar Dingin? Ternyata Nggak 🌀",
+   "angle": "kipas nggak menurunkan suhu kamar; membantu keringat menguap dari kulit; kamar kosong matikan",
+   "title": "Kipas Angin Bikin Kamar Dingin? Ternyata Nggak 🌀",
+   "music": "penasaran",
+   "style": {
+    "engine": "3D engine3d + foto Pixabay",
+    "card": "tengah atas"
+   },
+   "closing": "jawab-konflik",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview)",
+   "version": "v1",
+   "niche": "grass root (permintaan user 27 Nov)",
+   "status": "rendered"
+  },
+  {
+   "id": "e47-kerupuk-melempem",
+   "date": "2026-11-30",
+   "slot": "17:00",
+   "pillar": "dapur",
+   "topic": "Kerupuk Melempem Gara-Gara Kena Angin? 🍘",
+   "angle": "melempem karena tepung tapioka menyerap uap air dari udara lembap, bukan minyak; simpan di toples tertutup rapat",
+   "title": "Kerupuk Melempem Gara-Gara Kena Angin? 🍘",
+   "music": "penasaran",
+   "style": {
+    "engine": "3D engine3d + foto Pixabay",
+    "card": "tengah atas"
+   },
+   "closing": "jawab-konflik",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview)",
+   "version": "v1",
+   "niche": "grass root (permintaan user 27 Nov)",
+   "status": "rendered"
   }
  ],
  "pilots": [
