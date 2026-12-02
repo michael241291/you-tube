@@ -898,6 +898,90 @@
    "status": "scheduled",
    "zernio_youtube": "6b0acd0198b0c4bdbc802da6",
    "buffer_facebook": "6b0acd04b793a21e71e30987"
+  },
+  {
+   "id": "e48-panasin-motor",
+   "date": "2026-12-02",
+   "slot": "11:30",
+   "pillar": "motor",
+   "topic": "Motor Injeksi Masih Perlu Dipanasin? 🏍️",
+   "angle": "tetap perlu, cukup 1-5 menit langsam tanpa digeber (oli naik dulu)",
+   "title": "Motor Injeksi Masih Perlu Dipanasin? 🏍️",
+   "music": "penasaran",
+   "style": {
+    "engine": "3D engine3d + foto Pixabay",
+    "card": "tengah atas"
+   },
+   "closing": "jawab-konflik",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview)",
+   "version": "v1",
+   "niche": "grass root (permintaan user 27 Nov)",
+   "status": "scheduled",
+   "zernio_youtube": "6b0f76c2e267423f58dae8c5",
+   "buffer_facebook": "6b0f76c34d8d8b8a7352aecb"
+  },
+  {
+   "id": "e49-es-batu-keruh",
+   "date": "2026-12-02",
+   "slot": "17:00",
+   "pillar": "dapur/warung",
+   "topic": "Es Batu Rumah Kok Keruh, Es Kristal Bening? 🧊",
+   "angle": "keruh = gelembung udara terperangkap (beku luar ke dalam), bukan air kotor; es kristal bening karena beku satu arah, bukan kimia",
+   "title": "Es Batu Rumah Kok Keruh, Es Kristal Bening? 🧊",
+   "music": "penasaran",
+   "style": {
+    "engine": "3D engine3d + foto Pixabay",
+    "card": "tengah atas"
+   },
+   "closing": "jawab-konflik",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview)",
+   "version": "v1",
+   "niche": "grass root (permintaan user 27 Nov)",
+   "status": "scheduled",
+   "zernio_youtube": "6b0f79ca60cda50f548b10fc",
+   "buffer_facebook": "6b0f79cb5cc14d2c86b60786"
+  },
+  {
+   "id": "e50-hp-sinyal-jelek",
+   "date": "2026-12-03",
+   "slot": "11:30",
+   "pillar": "HP",
+   "topic": "HP Boros di Tempat Sinyal Jelek, Baterai Rusak? 📶",
+   "angle": "pemancar kerja lebih keras ke BTS, bukan baterai rusak/virus; mode pesawat",
+   "title": "HP Boros di Tempat Sinyal Jelek, Baterai Rusak? 📶",
+   "music": "penasaran",
+   "style": {
+    "engine": "3D engine3d + foto Pixabay",
+    "card": "tengah atas"
+   },
+   "closing": "jawab-konflik",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview)",
+   "version": "v1",
+   "niche": "grass root (permintaan user 27 Nov)",
+   "status": "scheduled",
+   "zernio_youtube": "6b0f7b87389884305c862d2e",
+   "buffer_facebook": "6b0f7b87667b9591ecfe9a76"
+  },
+  {
+   "id": "e51-bawang-nangis",
+   "date": "2026-12-03",
+   "slot": "17:00",
+   "pillar": "dapur",
+   "topic": "Motong Bawang Bikin Nangis, Gigit Sendok Ampuh? 🧅",
+   "angle": "gas dari sel pecah (belerang+enzim), bukan sekadar bau; pisau tajam & potong pelan > gigit sendok",
+   "title": "Motong Bawang Bikin Nangis, Gigit Sendok Ampuh? 🧅",
+   "music": "penasaran",
+   "style": {
+    "engine": "3D engine3d + foto Pixabay",
+    "card": "tengah atas"
+   },
+   "closing": "jawab-konflik",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview)",
+   "version": "v1",
+   "niche": "grass root (permintaan user 27 Nov)",
+   "status": "scheduled",
+   "zernio_youtube": "6b0f7d668e3ae83b0b982b6a",
+   "buffer_facebook": "6b0f7d67a547c92df831c9ef"
   }
  ],
  "pilots": [
