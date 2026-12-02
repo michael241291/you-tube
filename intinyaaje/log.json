@@ -982,6 +982,90 @@
    "status": "scheduled",
    "zernio_youtube": "6b0f7d668e3ae83b0b982b6a",
    "buffer_facebook": "6b0f7d67a547c92df831c9ef"
+  },
+  {
+   "id": "e52-charger-nyolok",
+   "date": "2026-12-04",
+   "slot": "11:30",
+   "pillar": "listrik",
+   "topic": "Charger Dibiarkan Nyolok, Bikin Token Cepat Habis? 🔌",
+   "angle": "tetap makan listrik tapi kecil (~0,5 W, ~Rp500/bulan); cabut demi keamanan",
+   "title": "Charger Dibiarkan Nyolok, Bikin Token Cepat Habis? 🔌",
+   "music": "penasaran",
+   "style": {
+    "engine": "3D engine3d + foto Pixabay",
+    "card": "tengah atas"
+   },
+   "closing": "jawab-konflik",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview)",
+   "version": "v1",
+   "niche": "grass root (permintaan user 27 Nov)",
+   "status": "scheduled",
+   "zernio_youtube": "6b105ae25affe14440ff3914",
+   "buffer_facebook": "6b105ae34eac4bd151539383"
+  },
+  {
+   "id": "e53-nitrogen-ban",
+   "date": "2026-12-04",
+   "slot": "17:00",
+   "pillar": "motor",
+   "topic": "Isi Ban Nitrogen, Beneran Anti Kempes? 🛞",
+   "angle": "bocor sedikit lebih lambat (tes CR setahun beda ~1,3 psi), bukan anti kempes; cek tekanan rutin",
+   "title": "Isi Ban Nitrogen, Beneran Anti Kempes? 🛞",
+   "music": "penasaran",
+   "style": {
+    "engine": "3D engine3d + foto Pixabay",
+    "card": "tengah atas"
+   },
+   "closing": "jawab-konflik",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview)",
+   "version": "v1",
+   "niche": "grass root (permintaan user 27 Nov)",
+   "status": "scheduled",
+   "zernio_youtube": "6b105e02a68e1ba1030a198c",
+   "buffer_facebook": "6b105e03ed0bd03a8118fb44"
+  },
+  {
+   "id": "e54-baju-hitam-pudar",
+   "date": "2026-12-05",
+   "slot": "11:30",
+   "pillar": "rumah",
+   "topic": "Baju Hitam Cepat Pudar, Salah Deterjen? 👕",
+   "angle": "UV memutus zat pewarna; deterjen/gesekan ikut; jemur terbalik di teduh",
+   "title": "Baju Hitam Cepat Pudar, Salah Deterjen? 👕",
+   "music": "penasaran",
+   "style": {
+    "engine": "3D engine3d + foto Pixabay",
+    "card": "tengah atas"
+   },
+   "closing": "jawab-konflik",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview)",
+   "version": "v1",
+   "niche": "grass root (permintaan user 27 Nov)",
+   "status": "scheduled",
+   "zernio_youtube": "6b105ffd03eab9de37ad3a0e",
+   "buffer_facebook": "6b105ffeed0bd03a811a2f5e"
+  },
+  {
+   "id": "e55-bunga-es",
+   "date": "2026-12-05",
+   "slot": "17:00",
+   "pillar": "rumah/kulkas",
+   "topic": "Bunga Es di Freezer, Tanda Dingin Maksimal? ❄️",
+   "angle": "uap air dari udara luar membeku; bukan tanda dingin maksimal; jarang buka pintu, cairkan rutin",
+   "title": "Bunga Es di Freezer, Tanda Dingin Maksimal? ❄️",
+   "music": "penasaran",
+   "style": {
+    "engine": "3D engine3d + foto Pixabay",
+    "card": "tengah atas"
+   },
+   "closing": "jawab-konflik",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview)",
+   "version": "v1",
+   "niche": "grass root (permintaan user 27 Nov)",
+   "status": "scheduled",
+   "zernio_youtube": "6b106336ba9aec3479df9d5c",
+   "buffer_facebook": "6b106337d500e15f13671c36"
   }
  ],
  "pilots": [
