@@ -2,7 +2,7 @@
 // Episode menulis scene.js: export default async function(K){ ...; return {scenes, card:[baris1,baris2,baris3], clips?} }
 import * as THREE from 'three';import {RGBELoader} from 'three/addons/loaders/RGBELoader.js';
 export async function makeKit(EP,WORDS,opt={}){
- const W=1080,H=1920;
+ const LAND=!!opt.land;const W=LAND?1920:1080,H=LAND?1080:1920;
  const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true,alpha:true});R.setSize(W,H);R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.05;R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.localClippingEnabled=true;R.setClearColor(0x000000,0);
  R.domElement.style.zIndex=1;document.body.insertBefore(R.domElement,document.body.firstChild);
  const S=new THREE.Scene();S.background=new THREE.Color(opt.bg||'#d9c7a6');
@@ -31,17 +31,17 @@ export async function makeKit(EP,WORDS,opt={}){
  function vign(){const gr=X.createLinearGradient(0,0,0,H);gr.addColorStop(0,'rgba(0,0,0,.35)');gr.addColorStop(.4,'rgba(0,0,0,0)');gr.addColorStop(.75,'rgba(0,0,0,0)');gr.addColorStop(1,'rgba(0,0,0,.45)');X.fillStyle=gr;X.fillRect(0,0,W,H)}
  // subtitle: maks 4 kata, y 1356 (di atas UI bawah YouTube)
  const PH=[];(()=>{let c=[];WORDS.forEach((w,i)=>{c.push(i);const e=/[.,?!]$/.test(w[0]);if(e||c.length>=4){PH.push(c);c=[]}});if(c.length)PH.push(c)})();
- let CAPX0=300;const CAPY=1356;
+ let CAPX0=300;const CAPY=LAND?968:1356;const CAPS=LAND?44:40;
  function captions(t){let k=-1;for(let j=0;j<PH.length;j++)if(t>=WT(PH[j][0])-.1)k=j;if(k<0)return -1;const ph=PH[k];const tEnd=k+1<PH.length?WT(PH[k+1][0])-.1:WORDS[ph[ph.length-1]][2]+.7;if(t>tEnd)return -1;
-  X.save();X.font=`800 40px ${F}`;const ws=ph.map(i=>WORDS[i][0].replace(/[.,?!]$/,''));const sp=X.measureText(' ').width;const wd=ws.map(s=>X.measureText(s).width);const tw=wd.reduce((a,b)=>a+b,0)+sp*(ws.length-1);
-  const x0=W/2+60-tw/2;CAPX0=x0-26;X.fillStyle='rgba(10,12,18,.78)';X.beginPath();X.roundRect(x0-22,CAPY-33,tw+44,66,18);X.fill();let x=x0;X.textBaseline='middle';
+  X.save();X.font=`800 ${CAPS}px ${F}`;const ws=ph.map(i=>WORDS[i][0].replace(/[.,?!]$/,''));const sp=X.measureText(' ').width;const wd=ws.map(s=>X.measureText(s).width);const tw=wd.reduce((a,b)=>a+b,0)+sp*(ws.length-1);
+  const x0=W/2+60-tw/2;CAPX0=x0-26;X.fillStyle='rgba(10,12,18,.78)';X.beginPath();X.roundRect(x0-22,CAPY-CAPS*.83,tw+44,CAPS*1.65,18);X.fill();let x=x0;X.textBaseline='middle';
   ws.forEach((s,j)=>{const i=ph[j];X.fillStyle=t>=WT(i)-.05&&t<WORDS[i][2]+.12?C.YEL:(t>=WT(i)?'#fff':'rgba(255,255,255,.55)');X.fillText(s,x,CAPY+2);x+=wd[j]+sp});X.restore();return k}
  let faceRules=[[/\?|siapa yang bener/,'bingung'],[/^jadi|^nah|ternyata|solusinya|intinya/,'dapat-ide'],[/mitos|bukan|nggak|masalahnya/,'kaget']];
  function faceFor(k){const s=PH[k].map(i=>WORDS[i][0].toLowerCase()).join(' ');for(const [re,n] of faceRules)if(re.test(s))return n;return k%3==0?'menunjuk':(k%3==1?'berpikir':'senang')}
  const FC={};function face(t,k){if(k<0)return;let k0=k;while(k0>0&&!/[.?!]$/.test(WORDS[PH[k0-1][PH[k0-1].length-1]][0]))k0--;const n=FC[k0]||(FC[k0]=faceFor(k0));const im=FIMG[n];if(!im.complete)return;
   const lt=t-(WT(PH[k0][0])-.1);const v=cl(lt/.3);const sc=(1+0.7*Math.pow(1-v,2)*(v<1?1:0))*(v>0?1:0);const s=118*Math.min(1,sc);X.drawImage(im,Math.max(8,CAPX0-126),CAPY-s/2-4,s,s)}
  // kartu INTINYA: tengah atas, di bawah zona UI atas (y>=350)
- function card(lines,t,t0){const a=fin(t,t0,.35);if(a<=0)return false;X.save();X.globalAlpha=a*.9;X.fillStyle='#0d1018';X.beginPath();X.roundRect(150,350,780,270,32);X.fill();X.restore();
-  pill('INTINYA',W/2,392,26,C.YEL,'#111',a);const ys=[458,515,580],sz=[42,38,48];lines.forEach((s,i)=>{let size=sz[i];X.save();X.font=`800 ${size}px ${F}`;while(X.measureText(s).width>720&&size>26){size-=2;X.font=`800 ${size}px ${F}`}X.restore();txt(s,W/2,ys[i],size,i==2?C.YEL:'#fff',{a:a*fin(t,t0+.3+.6*i)})});return true}
- return {THREE,R,S,cam,sun,W,H,X,C,F,lerp,cl,ez,L3,WT,I,T,add,all,show,look,rnd,fin,txt,pill,photo,vign,captions,face,card,loadImg,IMG,setFaceRules:r=>faceRules=r.concat(faceRules),EP,WORDS};
+ function card(lines,t,t0){const a=fin(t,t0,.35);if(a<=0)return false;const cw=LAND?1000:780,cy0=LAND?60:350;X.save();X.globalAlpha=a*.9;X.fillStyle='#0d1018';X.beginPath();X.roundRect(W/2-cw/2,cy0,cw,270,32);X.fill();X.restore();
+  pill('INTINYA',W/2,cy0+42,26,C.YEL,'#111',a);const ys=[cy0+108,cy0+165,cy0+230],sz=[42,38,48];lines.forEach((s,i)=>{let size=sz[i];X.save();X.font=`800 ${size}px ${F}`;while(X.measureText(s).width>cw-60&&size>26){size-=2;X.font=`800 ${size}px ${F}`}X.restore();txt(s,W/2,ys[i],size,i==2?C.YEL:'#fff',{a:a*fin(t,t0+.3+.6*i)})});return true}
+ return {LAND,THREE,R,S,cam,sun,W,H,X,C,F,lerp,cl,ez,L3,WT,I,T,add,all,show,look,rnd,fin,txt,pill,photo,vign,captions,face,card,loadImg,IMG,setFaceRules:r=>faceRules=r.concat(faceRules),EP,WORDS};
 }
