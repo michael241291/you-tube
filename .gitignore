@@ -18,3 +18,11 @@ intinyaaje/episodes/*/fr/
 intinyaaje/episodes/*/st/
 intinyaaje/long/*/voice/*.wav
 intinyaaje/episodes/*/clip/
+intinyaaje/long/*/c*/fr/
+intinyaaje/long/*/c*/st/
+intinyaaje/long/*/thumb/st/
+intinyaaje/long/*/c*/c*.mp4
+intinyaaje/long/*/*-final.mp4
+intinyaaje/long/*/list.txt
+intinyaaje/episodes/*/st/
+intinyaaje/episodes/*/fr/
