@@ -1066,6 +1066,72 @@
    "status": "scheduled",
    "zernio_youtube": "6b106336ba9aec3479df9d5c",
    "buffer_facebook": "6b106337d500e15f13671c36"
+  },
+  {
+   "id": "e56-colokan-numpuk",
+   "date": "2026-12-06",
+   "slot": "11:30",
+   "pillar": "listrik",
+   "topic": "Colokan Numpuk Aman Asal MCB Nggak Turun? 🔌",
+   "angle": "MCB lindungi kabel rumah, kontak T murah & sambungan longgar panas duluan; satu stopkontak satu alat besar. Pancingan l04",
+   "title": "Colokan Numpuk Aman Asal MCB Nggak Turun? 🔌",
+   "music": "penasaran",
+   "style": {
+    "engine": "3D engine3d + foto Pixabay",
+    "card": "tengah atas"
+   },
+   "closing": "jawab-konflik",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview)",
+   "version": "v1",
+   "niche": "grass root (permintaan user 27 Nov)",
+   "status": "scheduled",
+   "zernio_youtube": "6b134c60adf6a631c4e72511",
+   "buffer_facebook": "6b134c62791eaf0af2309499",
+   "funnel_long": "l04-salah-kaprah-rumah"
+  },
+  {
+   "id": "e57-campur-pemutih",
+   "date": "2026-12-06",
+   "slot": "17:00",
+   "pillar": "rumah",
+   "topic": "Campur Pemutih Biar Kamar Mandi Makin Bersih? 🧴",
+   "angle": "pemutih + pembersih asam = gas klorin beracun (BPOM). Pancingan l04",
+   "title": "Campur Pemutih Biar Kamar Mandi Makin Bersih? 🧴",
+   "music": "penasaran",
+   "style": {
+    "engine": "3D engine3d + foto Pixabay",
+    "card": "tengah atas"
+   },
+   "closing": "jawab-konflik",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview)",
+   "version": "v1",
+   "niche": "grass root (permintaan user 27 Nov)",
+   "status": "scheduled",
+   "zernio_youtube": "6b134ebad83c25ec479f7766",
+   "buffer_facebook": "6b134ebbeaa13026b61e669c",
+   "funnel_long": "l04-salah-kaprah-rumah"
+  },
+  {
+   "id": "e58-genset-dalam-rumah",
+   "date": "2026-12-07",
+   "slot": "11:30",
+   "pillar": "rumah/listrik",
+   "topic": "Genset di Dalam Rumah Aman Asal Nggak Bau Asap? ⚡",
+   "angle": "CO tak berwarna/berbau; genset selalu di luar. Pancingan l04",
+   "title": "Genset di Dalam Rumah Aman Asal Nggak Bau Asap? ⚡",
+   "music": "penasaran",
+   "style": {
+    "engine": "3D engine3d + foto Pixabay",
+    "card": "tengah atas"
+   },
+   "closing": "jawab-konflik",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview)",
+   "version": "v1",
+   "niche": "grass root (permintaan user 27 Nov)",
+   "status": "scheduled",
+   "zernio_youtube": "6b135195cb9d37c49d92646a",
+   "buffer_facebook": "6b135195791eaf0af232f189",
+   "funnel_long": "l04-salah-kaprah-rumah"
   }
  ],
  "pilots": [
@@ -1100,6 +1166,23 @@
     "youtube": "6ae30e5199d20553079516cd",
     "facebook": "6ae30e52b7b59a9a1c6b8ae5"
    },
+   "status": "scheduled"
+  }
+ ],
+ "long": [
+  {
+   "id": "l04-salah-kaprah-rumah",
+   "date": "2026-12-06",
+   "slot": "19:00",
+   "title": "5 Salah Kaprah di Rumah yang Bisa Bikin Celaka | Siapa yang Bener?",
+   "duration_s": 484.6,
+   "zernio_youtube": "6b134a49a9fba362308c48c1",
+   "shorts_pancingan": [
+    "e56-colokan-numpuk",
+    "e57-campur-pemutih",
+    "e58-genset-dalam-rumah"
+   ],
+   "basis": "Alur A: pola pemenang minyak wajan & pompa sumur",
    "status": "scheduled"
   }
  ]
