@@ -1132,6 +1132,138 @@
    "zernio_youtube": "6b135195cb9d37c49d92646a",
    "buffer_facebook": "6b135195791eaf0af232f189",
    "funnel_long": "l04-salah-kaprah-rumah"
+  },
+  {
+   "id": "e59-gas-bocor-saklar",
+   "date": "2026-12-09",
+   "slot": "11:30",
+   "pillar": "rumah/bahaya",
+   "topic": "Gas Elpiji Bocor, Boleh Nyalain Lampu? 💥",
+   "title": "Gas Elpiji Bocor, Boleh Nyalain Lampu? 💥",
+   "music": "misteri",
+   "style": {
+    "engine": "3D engine3d (+ klip Pixabay video 0-2,6 dtk)",
+    "card": "tengah atas",
+    "hook": "teks besar detik 0"
+   },
+   "format": "format baru 9 Des: 30-35 dtk, kalimat 1 kejadian/bahaya, judul via platformSpecificData.title",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview) GEM_STYLE punchy",
+   "version": "v1",
+   "niche": "grass root + musim hujan",
+   "status": "scheduled",
+   "zernio_youtube": "6b186a34db7b212d48698065",
+   "buffer_facebook": null,
+   "note_fb": "Buffer upload_asset minta izin tambahan (reconnect) - FB Reels belum dijadwalkan"
+  },
+  {
+   "id": "e60-motor-banjir-selah",
+   "date": "2026-12-09",
+   "slot": "17:00",
+   "pillar": "motor/rugi",
+   "topic": "Motor Mogok Habis Banjir, Langsung Diselah? 🌊",
+   "title": "Motor Mogok Habis Banjir, Langsung Diselah? 🌊",
+   "music": "petualangan",
+   "style": {
+    "engine": "3D engine3d (+ klip Pixabay video 0-2,6 dtk)",
+    "card": "tengah atas",
+    "hook": "teks besar detik 0"
+   },
+   "format": "format baru 9 Des: 30-35 dtk, kalimat 1 kejadian/bahaya, judul via platformSpecificData.title",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview) GEM_STYLE punchy",
+   "version": "v1",
+   "niche": "grass root + musim hujan",
+   "status": "scheduled",
+   "zernio_youtube": "6b186a36a6894aaa40f2dd43",
+   "buffer_facebook": null,
+   "note_fb": "Buffer upload_asset minta izin tambahan (reconnect) - FB Reels belum dijadwalkan"
+  },
+  {
+   "id": "e61-petir-hp",
+   "date": "2026-12-10",
+   "slot": "11:30",
+   "pillar": "cuaca/mitos",
+   "topic": "HP Bisa Narik Petir? ⚡",
+   "title": "HP Bisa Narik Petir? ⚡",
+   "music": "penasaran",
+   "style": {
+    "engine": "3D engine3d (+ klip Pixabay video 0-2,6 dtk)",
+    "card": "tengah atas",
+    "hook": "teks besar detik 0"
+   },
+   "format": "format baru 9 Des: 30-35 dtk, kalimat 1 kejadian/bahaya, judul via platformSpecificData.title",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview) GEM_STYLE punchy",
+   "version": "v1",
+   "niche": "grass root + musim hujan",
+   "status": "scheduled",
+   "zernio_youtube": "6b186a370cf03d1695fcbb4b",
+   "buffer_facebook": null,
+   "note_fb": "Buffer upload_asset minta izin tambahan (reconnect) - FB Reels belum dijadwalkan"
+  },
+  {
+   "id": "e62-kesetrum-tarik",
+   "date": "2026-12-10",
+   "slot": "17:00",
+   "pillar": "listrik/bahaya",
+   "topic": "Nolong Orang Kesetrum, Tarik Tangannya? ⚡",
+   "title": "Nolong Orang Kesetrum, Tarik Tangannya? ⚡",
+   "music": "misteri",
+   "style": {
+    "engine": "3D engine3d (+ klip Pixabay video 0-2,6 dtk)",
+    "card": "tengah atas",
+    "hook": "teks besar detik 0"
+   },
+   "format": "format baru 9 Des: 30-35 dtk, kalimat 1 kejadian/bahaya, judul via platformSpecificData.title",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview) GEM_STYLE punchy",
+   "version": "v1",
+   "niche": "grass root + musim hujan",
+   "status": "scheduled",
+   "zernio_youtube": "6b18658dba80316dc4fb3589",
+   "buffer_facebook": null,
+   "note_fb": "Buffer upload_asset minta izin tambahan (reconnect) - FB Reels belum dijadwalkan"
+  },
+  {
+   "id": "e63-ban-kempes-hujan",
+   "date": "2026-12-11",
+   "slot": "11:30",
+   "pillar": "motor/mitos",
+   "topic": "Ban Dikempesin Biar Nggak Licin Pas Hujan? 🌧️",
+   "title": "Ban Dikempesin Biar Nggak Licin Pas Hujan? 🌧️",
+   "music": "lofi",
+   "style": {
+    "engine": "3D engine3d (+ klip Pixabay video 0-2,6 dtk)",
+    "card": "tengah atas",
+    "hook": "teks besar detik 0"
+   },
+   "format": "format baru 9 Des: 30-35 dtk, kalimat 1 kejadian/bahaya, judul via platformSpecificData.title",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview) GEM_STYLE punchy",
+   "version": "v1",
+   "niche": "grass root + musim hujan",
+   "status": "scheduled",
+   "zernio_youtube": "6b18658eba80316dc4fb3590",
+   "buffer_facebook": null,
+   "note_fb": "Buffer upload_asset minta izin tambahan (reconnect) - FB Reels belum dijadwalkan"
+  },
+  {
+   "id": "e64-makanan-panas-kulkas",
+   "date": "2026-12-11",
+   "slot": "17:00",
+   "pillar": "dapur/mitos",
+   "topic": "Makanan Panas Nggak Boleh Masuk Kulkas? 🍲",
+   "title": "Makanan Panas Nggak Boleh Masuk Kulkas? 🍲",
+   "music": "ceria",
+   "style": {
+    "engine": "3D engine3d (+ klip Pixabay video 0-2,6 dtk)",
+    "card": "tengah atas",
+    "hook": "teks besar detik 0"
+   },
+   "format": "format baru 9 Des: 30-35 dtk, kalimat 1 kejadian/bahaya, judul via platformSpecificData.title",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview) GEM_STYLE punchy",
+   "version": "v1",
+   "niche": "grass root + musim hujan",
+   "status": "scheduled",
+   "zernio_youtube": "6b1866d862cd0c836390e8d7",
+   "buffer_facebook": null,
+   "note_fb": "Buffer upload_asset minta izin tambahan (reconnect) - FB Reels belum dijadwalkan"
   }
  ],
  "pilots": [
