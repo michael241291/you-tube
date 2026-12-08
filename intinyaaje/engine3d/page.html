@@ -18,7 +18,8 @@ window.render=(t)=>{const cur=SC.find(s=>t>=s.t0&&t<s.t1)||SC[SC.length-1];const
  if(cur.photo)K.photo(cur.photo,t,cur.t0,cur.t1,{dir:cur.dir||1});
  if(cur.clip&&cur.dark!==false)K.vign();
  if(cur.ov)cur.ov(t,lt,cur);
- const dt=t-cur.t0;if(dt<0.18&&cur.t0>0){X.fillStyle=`rgba(255,255,255,${0.35*(1-dt/0.18)})`;X.fillRect(0,0,W,H)}
+ const dt=t-cur.t0;if(dt<0.18&&cur.t0>0&&!cur.noFlash){X.fillStyle=`rgba(255,255,255,${0.35*(1-dt/0.18)})`;X.fillRect(0,0,W,H)}
+ if(D.hook&&t<D.hook.t1)K.hook(D.hook.lines,t,D.hook.t1);
  const cardOn=t>=tCard?K.card(D.card,t,tCard):false;
  if(!cardOn)K.txt('@intinyaaje',K.LAND?60:84,K.LAND?60:380,30,'rgba(255,255,255,.85)',{al:'left',w:700});
  const k=K.captions(t);K.face(t,k);

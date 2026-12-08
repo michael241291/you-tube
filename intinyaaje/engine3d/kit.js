@@ -40,8 +40,14 @@ export async function makeKit(EP,WORDS,opt={}){
  function faceFor(k){const s=PH[k].map(i=>WORDS[i][0].toLowerCase()).join(' ');for(const [re,n] of faceRules)if(re.test(s))return n;return k%3==0?'menunjuk':(k%3==1?'berpikir':'senang')}
  const FC={};function face(t,k){if(k<0)return;let k0=k;while(k0>0&&!/[.?!]$/.test(WORDS[PH[k0-1][PH[k0-1].length-1]][0]))k0--;const n=FC[k0]||(FC[k0]=faceFor(k0));const im=FIMG[n];if(!im.complete)return;
   const lt=t-(WT(PH[k0][0])-.1);const v=cl(lt/.3);const sc=(1+0.7*Math.pow(1-v,2)*(v<1?1:0))*(v>0?1:0);const s=118*Math.min(1,sc);X.drawImage(im,Math.max(8,CAPX0-126),CAPY-s/2-4,s,s)}
+
+ // HOOK besar di detik 0 (tanpa fade-in): lines = [baris putih, baris kuning], hilang di t1
+ function hook(lines,t,t1){const a=cl((t1-t)/.25);if(a<=0)return;const pop=1+0.18*Math.max(0,1-t/0.22);const y0=LAND?150:560;
+  lines.forEach((s,i)=>{let size=(i==0?78:92);X.save();X.font=`900 ${size}px ${F}`;while(X.measureText(s).width*1.2>W-100&&size>40){size-=2;X.font=`900 ${size}px ${F}`}
+   const y=y0+i*(size*1.18);X.globalAlpha=a;X.translate(W/2,y);X.scale(pop,pop);X.rotate(i==0?-0.025:0.02);X.textAlign='center';X.textBaseline='middle';X.lineJoin='round';
+   X.lineWidth=size*0.2;X.strokeStyle='#000';X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=20;X.strokeText(s,0,0);X.shadowBlur=0;X.fillStyle=i==0?'#fff':C.YEL;X.fillText(s,0,0);X.restore()})}
  // kartu INTINYA: tengah atas, di bawah zona UI atas (y>=350)
  function card(lines,t,t0){const a=fin(t,t0,.35);if(a<=0)return false;const cw=LAND?1000:780,cy0=LAND?60:350;X.save();X.globalAlpha=a*.9;X.fillStyle='#0d1018';X.beginPath();X.roundRect(W/2-cw/2,cy0,cw,270,32);X.fill();X.restore();
   pill('INTINYA',W/2,cy0+42,26,C.YEL,'#111',a);const ys=[cy0+108,cy0+165,cy0+230],sz=[42,38,48];lines.forEach((s,i)=>{let size=sz[i];X.save();X.font=`800 ${size}px ${F}`;while(X.measureText(s).width>cw-60&&size>26){size-=2;X.font=`800 ${size}px ${F}`}X.restore();txt(s,W/2,ys[i],size,i==2?C.YEL:'#fff',{a:a*fin(t,t0+.3+.6*i)})});return true}
- return {LAND,THREE,R,S,cam,sun,W,H,X,C,F,lerp,cl,ez,L3,WT,I,T,add,all,show,look,rnd,fin,txt,pill,photo,vign,captions,face,card,loadImg,IMG,setFaceRules:r=>faceRules=r.concat(faceRules),EP,WORDS};
+ return {LAND,THREE,R,S,cam,sun,W,H,X,C,F,lerp,cl,ez,L3,WT,I,T,add,all,show,look,rnd,fin,txt,pill,photo,vign,captions,face,card,hook,loadImg,IMG,setFaceRules:r=>faceRules=r.concat(faceRules),EP,WORDS};
 }
