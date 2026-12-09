@@ -219,4 +219,5 @@ Biaya suara batch buat ulang 29 Okt: ±7.000 kredit (10 take narasi + 18 take ho
 - Lingkungan cerah dan ramai: langit gradasi, rumah warna-warni, kerumunan, properti kotak. Tone mapping Neutral biar warna tidak pucat.
 - Kamera dekat setinggi dada–kepala, cut cepat, kepala jangan terpotong (faktor jarak ≥1.8).
 - Caption `capStyle:'bold'` (captionsBold): putih tebal ber-outline hitam, kata aktif kuning, 2 baris maks, di bawah tengah. Hook 2 baris besar di detik 0.
+- WAJIB (user 9 Des): stiker wajah user tetap tampil KECIL (96 px) di kiri subtitle — ciri khas, jangan dihilangkan.
 - Pertama dipakai di e70 (v3). Batch berikutnya pakai gaya ini.
