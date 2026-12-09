@@ -205,3 +205,9 @@ Biaya suara batch buat ulang 29 Okt: ±7.000 kredit (10 take narasi + 18 take ho
   - QC dengar: tools/music/judge.py (Gemini menilai backsound). Skor rata-rata v2 8,3 vs musik lama 7,5 pada e60. A/B langsung Gemini bias urutan → jangan dipakai.
   - Lyria (musik AI Google) tidak tersedia di free tier (limit 0); MusicGen Meta lisensi non-komersial → tidak dipakai.
 - (9 Des) Deskripsi YouTube: tambah 1 pertanyaan pancingan komentar sebelum tagar (dari panduan user).
+- (9 Des, user kirim analisis kompetitor: Kok Bisa?, Cari Tahu Ya, NontonYuk, InfoEkspress, PANITIA HARI KIAMAT) diterapkan:
+  - Konflik ≤5 dtk (sudah). WAJIB "rantai masalah": setelah jawaban utama, tambah lapisan kedua ("Masalahnya belum selesai…", "Tapi tunggu dulu…", "Belum selesai…") supaya jawaban tidak habis di detik 25.
+  - Topik taruhan tinggi: bahaya/rugi nyata, kontradiksi logika, kebiasaan lokal yang keliru. Hindari trivia tanpa dampak.
+  - Animasi orisinal = keunggulan (aman dari reused content). Klip Pixabay maksimal 2–3 dtk dan tidak di setiap video.
+  - Durasi 30–35 dtk, ending nyambung ke kalimat pembuka (loop).
+  - Deskripsi: sumber resmi + pertanyaan pancingan komentar.
