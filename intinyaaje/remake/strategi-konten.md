@@ -213,3 +213,10 @@ Biaya suara batch buat ulang 29 Okt: ±7.000 kredit (10 take narasi + 18 take ho
   - Deskripsi: sumber resmi + pertanyaan pancingan komentar.
 - (9 Des) Optimasi channel: 6 playlist tema dibuat (ID di log.json "playlists"); semua Shorts + 3 video panjang dimasukkan, bahasa video & metadata diset "id". Thumbnail kustom berhasil (channel terverifikasi) → video panjang l02/l03/l04 dipasang thumbnail. Shorts baru: subtitle .srt (tools/srt.py) + cover (frame 1,2 dtk berisi hook) + playlistId lewat posts_create_post. Komentar dibalas manual (penjadwalan otomatis harian ditolak izin; jalankan saat sesi aktif).
 - Buffer paket gratis: maksimal 10 postingan terjadwal → jadwalkan FB maksimal ±5 hari ke depan.
+
+## Gaya visual "blocky" (9 Des, tiru visual Shorts s-RvcDSOwF0)
+- Karakter kotak ala Roblox dari `engine3d/blocky.js` (makeBlocky): kepala kubus + wajah 2D ekspresif (kaget/marah/takut/bingung/sakit/bersin), anggota badan kotak.
+- Lingkungan cerah dan ramai: langit gradasi, rumah warna-warni, kerumunan, properti kotak. Tone mapping Neutral biar warna tidak pucat.
+- Kamera dekat setinggi dada–kepala, cut cepat, kepala jangan terpotong (faktor jarak ≥1.8).
+- Caption `capStyle:'bold'` (captionsBold): putih tebal ber-outline hitam, kata aktif kuning, 2 baris maks, di bawah tengah. Hook 2 baris besar di detik 0.
+- Pertama dipakai di e70 (v3). Batch berikutnya pakai gaya ini.
