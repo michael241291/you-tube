@@ -41,6 +41,18 @@ export async function makeKit(EP,WORDS,opt={}){
  const FC={};function face(t,k){if(k<0)return;let k0=k;while(k0>0&&!/[.?!]$/.test(WORDS[PH[k0-1][PH[k0-1].length-1]][0]))k0--;const n=FC[k0]||(FC[k0]=faceFor(k0));const im=FIMG[n];if(!im.complete)return;
   const lt=t-(WT(PH[k0][0])-.1);const v=cl(lt/.3);const sc=(1+0.7*Math.pow(1-v,2)*(v<1?1:0))*(v>0?1:0);const s=118*Math.min(1,sc);X.drawImage(im,Math.max(8,CAPX0-126),CAPY-s/2-4,s,s)}
 
+
+ // gaya teks besar ala Shorts viral: putih tebal bergaris hitam, kata aktif kuning, tengah layar (tanpa avatar)
+ function captionsBold(t,y=1240){let k=-1;for(let j=0;j<PH.length;j++)if(t>=WT(PH[j][0])-.1)k=j;if(k<0)return -1;const ph=PH[k];const tEnd=k+1<PH.length?WT(PH[k+1][0])-.1:WORDS[ph[ph.length-1]][2]+.7;if(t>tEnd)return -1;
+  const ws=ph.map(i=>WORDS[i][0].replace(/[.,?!:;]$/,''));let size=LAND?64:78;X.save();X.font=`900 ${size}px ${F}`;const sp=()=>size*0.42;
+  // bungkus jadi maks 2 baris
+  const maxW=W-140;let lines=[[]],lw=[0];ws.forEach((s,j)=>{const w=X.measureText(s).width;const L=lines.length-1;if(lw[L]+w>maxW&&lines[L].length){lines.push([]);lw.push(0)}const L2=lines.length-1;lines[L2].push(j);lw[L2]+=w+sp()});
+  const lt=t-(WT(ph[0])-.1);const pop=1+0.12*Math.max(0,1-lt/0.12);
+  X.textBaseline='middle';X.lineJoin='round';
+  lines.forEach((ln,li)=>{const tw=ln.reduce((a,j)=>a+X.measureText(ws[j]).width,0)+sp()*(ln.length-1);let x=W/2-tw/2;const yy=y+(li-(lines.length-1)/2)*size*1.12;
+   ln.forEach(j=>{const i=ph[j];const w=X.measureText(ws[j]).width;const act=t>=WT(i)-.05&&t<WORDS[i][2]+.12;X.save();X.translate(x+w/2,yy);const sc=pop*(act?1.08:1);X.scale(sc,sc);
+    X.textAlign='center';X.lineWidth=size*0.22;X.strokeStyle='#000';X.strokeText(ws[j],0,0);X.fillStyle=act?C.YEL:'#fff';X.fillText(ws[j],0,0);X.restore();x+=w+sp()})});
+  X.restore();return k}
  // HOOK besar di detik 0 (tanpa fade-in): lines = [baris putih, baris kuning], hilang di t1
  function hook(lines,t,t1){const a=cl((t1-t)/.25);if(a<=0)return;const pop=1+0.18*Math.max(0,1-t/0.22);const y0=LAND?150:560;
   lines.forEach((s,i)=>{let size=(i==0?78:92);X.save();X.font=`900 ${size}px ${F}`;while(X.measureText(s).width*1.2>W-100&&size>40){size-=2;X.font=`900 ${size}px ${F}`}
@@ -49,5 +61,5 @@ export async function makeKit(EP,WORDS,opt={}){
  // kartu INTINYA: tengah atas, di bawah zona UI atas (y>=350)
  function card(lines,t,t0){const a=fin(t,t0,.35);if(a<=0)return false;const cw=LAND?1000:780,cy0=LAND?60:350;X.save();X.globalAlpha=a*.9;X.fillStyle='#0d1018';X.beginPath();X.roundRect(W/2-cw/2,cy0,cw,270,32);X.fill();X.restore();
   pill('INTINYA',W/2,cy0+42,26,C.YEL,'#111',a);const ys=[cy0+108,cy0+165,cy0+230],sz=[42,38,48];lines.forEach((s,i)=>{let size=sz[i];X.save();X.font=`800 ${size}px ${F}`;while(X.measureText(s).width>cw-60&&size>26){size-=2;X.font=`800 ${size}px ${F}`}X.restore();txt(s,W/2,ys[i],size,i==2?C.YEL:'#fff',{a:a*fin(t,t0+.3+.6*i)})});return true}
- return {LAND,THREE,R,S,cam,sun,W,H,X,C,F,lerp,cl,ez,L3,WT,I,T,add,all,show,look,rnd,fin,txt,pill,photo,vign,captions,face,card,hook,loadImg,IMG,setFaceRules:r=>faceRules=r.concat(faceRules),EP,WORDS};
+ return {LAND,THREE,R,S,cam,sun,W,H,X,C,F,lerp,cl,ez,L3,WT,I,T,add,all,show,look,rnd,fin,txt,pill,photo,vign,captions,captionsBold,face,card,hook,loadImg,IMG,setFaceRules:r=>faceRules=r.concat(faceRules),EP,WORDS};
 }

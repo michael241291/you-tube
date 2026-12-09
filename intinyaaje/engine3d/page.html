@@ -22,7 +22,7 @@ window.render=(t)=>{const cur=SC.find(s=>t>=s.t0&&t<s.t1)||SC[SC.length-1];const
  if(D.hook&&t<D.hook.t1)K.hook(D.hook.lines,t,D.hook.t1);
  const cardOn=t>=tCard?K.card(D.card,t,tCard):false;
  if(!cardOn)K.txt('@intinyaaje',K.LAND?60:84,K.LAND?60:380,30,'rgba(255,255,255,.85)',{al:'left',w:700});
- const k=K.captions(t);K.face(t,k);
+ if(D.capStyle==='bold'){K.captionsBold(t,D.capY||1240)}else{const k=K.captions(t);K.face(t,k);}
  const ef=cl((t-(END-0.5))/0.5);if(ef>0){X.fillStyle=`rgba(0,0,0,${ef})`;X.fillRect(0,0,W,H)}};
 window.END=END;window.CLIPS=(D.clips||[]);
 await document.fonts.load(`800 40px Poppins`);await Promise.all(Object.values(K.IMG).map(im=>im.decode().catch(()=>{})));
