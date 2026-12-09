@@ -31,28 +31,28 @@ export async function makeKit(EP,WORDS,opt={}){
  function vign(){const gr=X.createLinearGradient(0,0,0,H);gr.addColorStop(0,'rgba(0,0,0,.35)');gr.addColorStop(.4,'rgba(0,0,0,0)');gr.addColorStop(.75,'rgba(0,0,0,0)');gr.addColorStop(1,'rgba(0,0,0,.45)');X.fillStyle=gr;X.fillRect(0,0,W,H)}
  // subtitle: maks 4 kata, y 1356 (di atas UI bawah YouTube)
  const PH=[];(()=>{let c=[];WORDS.forEach((w,i)=>{c.push(i);const e=/[.,?!]$/.test(w[0]);if(e||c.length>=4){PH.push(c);c=[]}});if(c.length)PH.push(c)})();
- let CAPX0=300;const CAPY=LAND?968:1356;const CAPS=LAND?44:40;
+ let CAPX0=300;let CAPY=LAND?968:1356;const CAPS=LAND?44:40;
  function captions(t){let k=-1;for(let j=0;j<PH.length;j++)if(t>=WT(PH[j][0])-.1)k=j;if(k<0)return -1;const ph=PH[k];const tEnd=k+1<PH.length?WT(PH[k+1][0])-.1:WORDS[ph[ph.length-1]][2]+.7;if(t>tEnd)return -1;
   X.save();X.font=`800 ${CAPS}px ${F}`;const ws=ph.map(i=>WORDS[i][0].replace(/[.,?!]$/,''));const sp=X.measureText(' ').width;const wd=ws.map(s=>X.measureText(s).width);const tw=wd.reduce((a,b)=>a+b,0)+sp*(ws.length-1);
   const x0=W/2+60-tw/2;CAPX0=x0-26;X.fillStyle='rgba(10,12,18,.78)';X.beginPath();X.roundRect(x0-22,CAPY-CAPS*.83,tw+44,CAPS*1.65,18);X.fill();let x=x0;X.textBaseline='middle';
   ws.forEach((s,j)=>{const i=ph[j];X.fillStyle=t>=WT(i)-.05&&t<WORDS[i][2]+.12?C.YEL:(t>=WT(i)?'#fff':'rgba(255,255,255,.55)');X.fillText(s,x,CAPY+2);x+=wd[j]+sp});X.restore();return k}
  let faceRules=[[/\?|siapa yang bener/,'bingung'],[/^jadi|^nah|ternyata|solusinya|intinya/,'dapat-ide'],[/mitos|bukan|nggak|masalahnya/,'kaget']];
  function faceFor(k){const s=PH[k].map(i=>WORDS[i][0].toLowerCase()).join(' ');for(const [re,n] of faceRules)if(re.test(s))return n;return k%3==0?'menunjuk':(k%3==1?'berpikir':'senang')}
- const FC={};function face(t,k){if(k<0)return;let k0=k;while(k0>0&&!/[.?!]$/.test(WORDS[PH[k0-1][PH[k0-1].length-1]][0]))k0--;const n=FC[k0]||(FC[k0]=faceFor(k0));const im=FIMG[n];if(!im.complete)return;
-  const lt=t-(WT(PH[k0][0])-.1);const v=cl(lt/.3);const sc=(1+0.7*Math.pow(1-v,2)*(v<1?1:0))*(v>0?1:0);const s=118*Math.min(1,sc);X.drawImage(im,Math.max(8,CAPX0-126),CAPY-s/2-4,s,s)}
+ const FC={};function face(t,k,fs=118){if(k<0)return;let k0=k;while(k0>0&&!/[.?!]$/.test(WORDS[PH[k0-1][PH[k0-1].length-1]][0]))k0--;const n=FC[k0]||(FC[k0]=faceFor(k0));const im=FIMG[n];if(!im.complete)return;
+  const lt=t-(WT(PH[k0][0])-.1);const v=cl(lt/.3);const sc=(1+0.7*Math.pow(1-v,2)*(v<1?1:0))*(v>0?1:0);const s=fs*Math.min(1,sc);X.drawImage(im,Math.max(8,CAPX0-fs-8),CAPY-s/2-4,s,s)}
 
 
  // gaya teks besar ala Shorts viral: putih tebal bergaris hitam, kata aktif kuning, tengah layar (tanpa avatar)
  function captionsBold(t,y=1240){let k=-1;for(let j=0;j<PH.length;j++)if(t>=WT(PH[j][0])-.1)k=j;if(k<0)return -1;const ph=PH[k];const tEnd=k+1<PH.length?WT(PH[k+1][0])-.1:WORDS[ph[ph.length-1]][2]+.7;if(t>tEnd)return -1;
-  const ws=ph.map(i=>WORDS[i][0].replace(/[.,?!:;]$/,''));let size=LAND?64:78;X.save();X.font=`900 ${size}px ${F}`;const sp=()=>size*0.42;
+  const ws=ph.map(i=>WORDS[i][0].replace(/[.,?!:;]$/,''));let size=LAND?64:78;X.save();X.font=`900 ${size}px ${F}`;const sp=()=>size*0.5;
   // bungkus jadi maks 2 baris
-  const maxW=W-140;let lines=[[]],lw=[0];ws.forEach((s,j)=>{const w=X.measureText(s).width;const L=lines.length-1;if(lw[L]+w>maxW&&lines[L].length){lines.push([]);lw.push(0)}const L2=lines.length-1;lines[L2].push(j);lw[L2]+=w+sp()});
+  const cx=W/2+52;const maxW=W-330;let lines=[[]],lw=[0];ws.forEach((s,j)=>{const w=X.measureText(s).width;const L=lines.length-1;if(lw[L]+w>maxW&&lines[L].length){lines.push([]);lw.push(0)}const L2=lines.length-1;lines[L2].push(j);lw[L2]+=w+sp()});
   const lt=t-(WT(ph[0])-.1);const pop=1+0.12*Math.max(0,1-lt/0.12);
   X.textBaseline='middle';X.lineJoin='round';
-  lines.forEach((ln,li)=>{const tw=ln.reduce((a,j)=>a+X.measureText(ws[j]).width,0)+sp()*(ln.length-1);let x=W/2-tw/2;const yy=y+(li-(lines.length-1)/2)*size*1.12;
+  lines.forEach((ln,li)=>{const tw=ln.reduce((a,j)=>a+X.measureText(ws[j]).width,0)+sp()*(ln.length-1);let x=cx-tw/2;if(li==0||x-16<CAPX0)CAPX0=x-16;const yy=y+(li-(lines.length-1)/2)*size*1.12;
    ln.forEach(j=>{const i=ph[j];const w=X.measureText(ws[j]).width;const act=t>=WT(i)-.05&&t<WORDS[i][2]+.12;X.save();X.translate(x+w/2,yy);const sc=pop*(act?1.08:1);X.scale(sc,sc);
     X.textAlign='center';X.lineWidth=size*0.22;X.strokeStyle='#000';X.strokeText(ws[j],0,0);X.fillStyle=act?C.YEL:'#fff';X.fillText(ws[j],0,0);X.restore();x+=w+sp()})});
-  X.restore();return k}
+  X.restore();CAPY=y;return k}
  // HOOK besar di detik 0 (tanpa fade-in): lines = [baris putih, baris kuning], hilang di t1
  function hook(lines,t,t1){const a=cl((t1-t)/.25);if(a<=0)return;const pop=1+0.18*Math.max(0,1-t/0.22);const y0=LAND?150:560;
   lines.forEach((s,i)=>{let size=(i==0?78:92);X.save();X.font=`900 ${size}px ${F}`;while(X.measureText(s).width*1.2>W-100&&size>40){size-=2;X.font=`900 ${size}px ${F}`}
