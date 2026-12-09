@@ -197,3 +197,11 @@ Biaya suara batch buat ulang 29 Okt: ±7.000 kredit (10 take narasi + 18 take ho
   - Topik: bahaya/rugi sehari-hari + musiman (musim hujan Desember: banjir, petir, ban licin). Tanpa topik pesawat.
   - Judul YouTube: pertanyaan pendek + emoji lewat `posts_create_post` platformSpecificData.title.
   - Batch pertama: e59 gas bocor/saklar, e60 motor banjir diselah, e61 HP narik petir, e62 tarik orang kesetrum, e63 ban dikempesin pas hujan, e64 makanan panas masuk kulkas.
+- (9 Des, user: "suara & jumlah posting jangan diganti, backsound bisa lebih bagus; kalau ada yang lebih bagus nggak masalah") **BACKSOUND v2** (berlaku mulai e60):
+  - Musik orisinal BARU per video (tools/music/compose.py, FluidR3_GM + drum sintesis + mastering pedalboard), tetap tanpa musik pihak ketiga (aman Content ID). Mood: tegang (bahaya), penasaran (mitos), sains.
+  - Sinkron narasi: boom di detik 0 → groove → drum berhenti saat "Siapa yang bener?" + riser → drop di "intinya" → jeda sunyi 0,4 dtk sebelum "Jadi" → resolusi tenang di kartu.
+  - SFX kontekstual per video di <ep>/sfx.json (zap, splash, thunder, clank, click, pop…), SFX di-lowpass 7,5 kHz agar tidak cempreng.
+  - Mix: tools/music/remix.py → ducking sidechain, loudness -14 LUFS (standar YouTube). Langkah produksi: render → build.py → compose.py → remix.py → upload -v2.mp4.
+  - QC dengar: tools/music/judge.py (Gemini menilai backsound). Skor rata-rata v2 8,3 vs musik lama 7,5 pada e60. A/B langsung Gemini bias urutan → jangan dipakai.
+  - Lyria (musik AI Google) tidak tersedia di free tier (limit 0); MusicGen Meta lisensi non-komersial → tidak dipakai.
+- (9 Des) Deskripsi YouTube: tambah 1 pertanyaan pancingan komentar sebelum tagar (dari panduan user).
