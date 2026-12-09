@@ -211,3 +211,5 @@ Biaya suara batch buat ulang 29 Okt: ±7.000 kredit (10 take narasi + 18 take ho
   - Animasi orisinal = keunggulan (aman dari reused content). Klip Pixabay maksimal 2–3 dtk dan tidak di setiap video.
   - Durasi 30–35 dtk, ending nyambung ke kalimat pembuka (loop).
   - Deskripsi: sumber resmi + pertanyaan pancingan komentar.
+- (9 Des) Optimasi channel: 6 playlist tema dibuat (ID di log.json "playlists"); semua Shorts + 3 video panjang dimasukkan, bahasa video & metadata diset "id". Thumbnail kustom berhasil (channel terverifikasi) → video panjang l02/l03/l04 dipasang thumbnail. Shorts baru: subtitle .srt (tools/srt.py) + cover (frame 1,2 dtk berisi hook) + playlistId lewat posts_create_post. Komentar dibalas manual (penjadwalan otomatis harian ditolak izin; jalankan saat sesi aktif).
+- Buffer paket gratis: maksimal 10 postingan terjadwal → jadwalkan FB maksimal ±5 hari ke depan.

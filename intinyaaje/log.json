@@ -1258,6 +1258,108 @@
    "status": "scheduled",
    "zernio_youtube": "6b1866d862cd0c836390e8d7",
    "buffer_facebook": "6b18c75803621d5071607052"
+  },
+  {
+   "id": "e65-hazard-hujan",
+   "date": "2026-12-12",
+   "slot": "11:30",
+   "title": "Hujan Deras, Nyalain Hazard Biar Aman? 🌧️",
+   "topic": "Hujan Deras, Nyalain Hazard Biar Aman? 🌧️",
+   "music": "orisinal v2 (tegang) + SFX",
+   "version": "v2",
+   "format": "rantai masalah + loop ending + hook detik 0, 3D orisinal tanpa klip stok",
+   "playlist": "PLRISEZpke0Ls",
+   "subtitle": "subtitle.id.srt",
+   "cover": "cover.jpg",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview) GEM_STYLE punchy",
+   "status": "scheduled",
+   "zernio_youtube": "6b190b9cceb139686141cd23",
+   "buffer_facebook": "6b190bb015c75033616d11e1"
+  },
+  {
+   "id": "e66-neduh-flyover",
+   "date": "2026-12-12",
+   "slot": "17:00",
+   "title": "Neduh di Kolong Flyover, Cuma Sebentar Kok? 🌉",
+   "topic": "Neduh di Kolong Flyover, Cuma Sebentar Kok? 🌉",
+   "music": "orisinal v2 (tegang) + SFX",
+   "version": "v2",
+   "format": "rantai masalah + loop ending + hook detik 0, 3D orisinal tanpa klip stok",
+   "playlist": "PLRISEZpke0Ls",
+   "subtitle": "subtitle.id.srt",
+   "cover": "cover.jpg",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview) GEM_STYLE punchy",
+   "status": "scheduled",
+   "zernio_youtube": "6b1910d69ef866f8b718457c",
+   "buffer_facebook": "6b1910e2308d8eee1829ee78"
+  },
+  {
+   "id": "e67-bensin-subuh",
+   "date": "2026-12-13",
+   "slot": "11:30",
+   "title": "Isi Bensin Subuh Dapat Lebih Banyak? ⛽",
+   "topic": "Isi Bensin Subuh Dapat Lebih Banyak? ⛽",
+   "music": "orisinal v2 (penasaran) + SFX",
+   "version": "v2",
+   "format": "rantai masalah + loop ending + hook detik 0, 3D orisinal tanpa klip stok",
+   "playlist": "PLRISEZpke0Ls",
+   "subtitle": "subtitle.id.srt",
+   "cover": "cover.jpg",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview) GEM_STYLE punchy",
+   "status": "scheduled",
+   "zernio_youtube": "6b190b9e2f8ae7bc19f91e5f",
+   "buffer_facebook": "6b190bb0896e10bc6c9b750d"
+  },
+  {
+   "id": "e68-kabel-banjir",
+   "date": "2026-12-13",
+   "slot": "17:00",
+   "title": "Kabel Putus di Banjir, Aman Pakai Sandal Karet? ⚡",
+   "topic": "Kabel Putus di Banjir, Aman Pakai Sandal Karet? ⚡",
+   "music": "orisinal v2 (tegang) + SFX",
+   "version": "v2",
+   "format": "rantai masalah + loop ending + hook detik 0, 3D orisinal tanpa klip stok",
+   "playlist": "PLOIy2uRnGDds",
+   "subtitle": "subtitle.id.srt",
+   "cover": "cover.jpg",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview) GEM_STYLE punchy",
+   "status": "scheduled",
+   "zernio_youtube": "6b190ba02f8ae7bc19f91e79",
+   "buffer_facebook": "6b190bb17d652fbdc824b27a"
+  },
+  {
+   "id": "e69-rebus-air-ulang",
+   "date": "2026-12-14",
+   "slot": "11:30",
+   "title": "Air Direbus Dua Kali Jadi Racun? 🫖",
+   "topic": "Air Direbus Dua Kali Jadi Racun? 🫖",
+   "music": "orisinal v2 (sains) + SFX",
+   "version": "v2",
+   "format": "rantai masalah + loop ending + hook detik 0, 3D orisinal tanpa klip stok",
+   "playlist": "PLUs2Z4nPgZDo",
+   "subtitle": "subtitle.id.srt",
+   "cover": "cover.jpg",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview) GEM_STYLE punchy",
+   "status": "scheduled",
+   "zernio_youtube": "6b190e2969328fc1f7b20295",
+   "buffer_facebook": "6b190e2f329a6542f16f80a7"
+  },
+  {
+   "id": "e70-kehujanan-pilek",
+   "date": "2026-12-14",
+   "slot": "17:00",
+   "title": "Kehujanan Bikin Pilek? 🤧",
+   "topic": "Kehujanan Bikin Pilek? 🤧",
+   "music": "orisinal v2 (penasaran) + SFX",
+   "version": "v2",
+   "format": "rantai masalah + loop ending + hook detik 0, 3D orisinal tanpa klip stok",
+   "playlist": "PLEn34xx9OngY",
+   "subtitle": "subtitle.id.srt",
+   "cover": "cover.jpg",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview) GEM_STYLE punchy",
+   "status": "scheduled",
+   "zernio_youtube": "6b1910d79ef866f8b7184599",
+   "buffer_facebook": null
   }
  ],
  "pilots": [
@@ -1311,5 +1413,13 @@
    "basis": "Alur A: pola pemenang minyak wajan & pompa sumur",
    "status": "scheduled"
   }
- ]
+ ],
+ "playlists": {
+  "PLOIy2uRnGDds": "Bahaya di Rumah: Siapa yang Bener?",
+  "PLRISEZpke0Ls": "Motor & Jalan: Mitos vs Fakta",
+  "PLUs2Z4nPgZDo": "Mitos Dapur & Kulkas",
+  "PLLuKx84hT0ug": "HP, Charger & Listrik",
+  "PLEn34xx9OngY": "Kok Bisa? Tubuh, Alam & Benda Sekitar",
+  "PLD35Ho9nyfYQ": "Video Panjang: Bedah Lengkap"
+ }
 }
