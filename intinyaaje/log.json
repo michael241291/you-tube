@@ -1360,6 +1360,78 @@
    "status": "scheduled",
    "zernio_youtube": "6b1910d79ef866f8b7184599",
    "buffer_facebook": "6b1929130f245079dc34880c"
+  },
+  {
+   "id": "e71-knalpot-odol",
+   "title": "Kena Knalpot, Oles Odol? 🔥",
+   "scheduled_utc": "2026-12-15T04:30:00Z",
+   "playlist": "PLRISEZpke0Ls",
+   "style": "blocky + wajah kecil + caption bold",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview) GEM_STYLE punchy (tools/gemtts/style_punchy.txt)",
+   "music": "backsound v2 tegang",
+   "video": "episodes/e71-knalpot-odol/e71-knalpot-odol-v2.mp4",
+   "zernio_post": "6b1adda86469c3286f12dc96",
+   "buffer_post": "6b1addb0ddcaa13e65610321"
+  },
+  {
+   "id": "e72-mimisan-dongak",
+   "title": "Mimisan, Kepala Didongakkan? 🩸",
+   "scheduled_utc": "2026-12-15T10:00:00Z",
+   "playlist": "PLOIy2uRnGDds",
+   "style": "blocky + wajah kecil + caption bold",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview) GEM_STYLE punchy (tools/gemtts/style_punchy.txt)",
+   "music": "backsound v2 penasaran",
+   "video": "episodes/e72-mimisan-dongak/e72-mimisan-dongak-v2.mp4",
+   "zernio_post": "6b1ade3e1c7bf84102ee69f8",
+   "buffer_post": "6b1ade44e5045ca2c293143a"
+  },
+  {
+   "id": "e73-helm-dekat",
+   "title": "Deket Doang, Nggak Usah Helm? 🪖",
+   "scheduled_utc": "2026-12-16T04:30:00Z",
+   "playlist": "PLRISEZpke0Ls",
+   "style": "blocky + wajah kecil + caption bold",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview) GEM_STYLE punchy (tools/gemtts/style_punchy.txt)",
+   "music": "backsound v2 tegang",
+   "video": "episodes/e73-helm-dekat/e73-helm-dekat-v2.mp4",
+   "zernio_post": "6b1ae042021c8d66790d58fc",
+   "buffer_draft": "6b1ae0483ace226fc1403763"
+  },
+  {
+   "id": "e74-ac-16-derajat",
+   "title": "AC 16 Derajat Biar Cepat Dingin? ❄️",
+   "scheduled_utc": "2026-12-16T10:00:00Z",
+   "playlist": "PLLuKx84hT0ug",
+   "style": "blocky + wajah kecil + caption bold",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview) GEM_STYLE punchy (tools/gemtts/style_punchy.txt)",
+   "music": "backsound v2 sains",
+   "video": "episodes/e74-ac-16-derajat/e74-ac-16-derajat-v2.mp4",
+   "zernio_post": "6b1ae1e8523fef94b65f90fc",
+   "buffer_draft": "6b1ae1efd8ebe6dfeac29b28"
+  },
+  {
+   "id": "e75-mandi-malam",
+   "title": "Mandi Malam Bikin Paru-Paru Basah? 🚿",
+   "scheduled_utc": "2026-12-17T04:30:00Z",
+   "playlist": "PLEn34xx9OngY",
+   "style": "blocky + wajah kecil + caption bold",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview) GEM_STYLE punchy (tools/gemtts/style_punchy.txt)",
+   "music": "backsound v2 penasaran",
+   "video": "episodes/e75-mandi-malam/e75-mandi-malam-v2.mp4",
+   "zernio_post": "6b1ae3530138be10170b138f",
+   "buffer_draft": "6b1ae359d837fce5e68fb552"
+  },
+  {
+   "id": "e76-tersedak-minum",
+   "title": "Tersedak Bakso, Kasih Minum? 😵",
+   "scheduled_utc": "2026-12-17T10:00:00Z",
+   "playlist": "PLOIy2uRnGDds",
+   "style": "blocky + wajah kecil + caption bold",
+   "voice": "Gemini TTS Puck (gemini-3.1-flash-tts-preview) GEM_STYLE punchy (tools/gemtts/style_punchy.txt)",
+   "music": "backsound v2 tegang",
+   "video": "episodes/e76-tersedak-minum/e76-tersedak-minum-v2.mp4",
+   "zernio_post": "6b1ae56ff7e4be10da3f3edb",
+   "buffer_draft": "6b1ae575d837fce5e69040c2"
   }
  ],
  "pilots": [
