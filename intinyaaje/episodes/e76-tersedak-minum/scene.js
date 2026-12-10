@@ -40,7 +40,7 @@ export default async function(K){
    ov:t=>{txt('SIAPA YANG BENER?',W/2,560,66,'#fff',{a:fin(t,tSiapa)});txt('KITA CARI INTINYA!',W/2,660,74,C.YEL,{a:fin(t,T('kita cari')-.1)})}},
   // masih bisa batuk: suruh batuk kencang
   {t0:tKalau,d3:(t,lt)=>{show(B.street,B.skySun,B.cloudsG,table,joko,puff);stand(joko,3.5,-1.25,Math.PI);const c=Math.max(0,Math.sin(t*9));Bk.pose(joko,{aL:-0.4,aR:-1.6,lean:0.25*c});joko.userData.headG.rotation.x=0;Bk.expr(joko,c>0.5?'bersin':'sakit');
-    puff.run(t,Math.floor(t*9/(2*Math.PI))*(2*Math.PI)/9,new THREE.Vector3(3.5,1.55,-1.0),{sp:0.8,up:0.1,dur:0.5,spread:1,dir:0});look([4.6,1.6,-0.2],[3.5,1.2,-1.25],2.3)},
+    puff.run(t,Math.floor(t*9/(2*Math.PI))*(2*Math.PI)/9,new THREE.Vector3(3.5,1.5,-1.5),{sp:0.8,up:0.1,dur:0.5,spread:1,dir:Math.PI});look([4.6,1.6,-2.9],[3.5,1.2,-1.25],2.1)},
    ov:t=>{P('MASIH BISA BATUK & BICARA?',520,30,C.DARK,'#fff',fin(t,tKalau+.2));if(t>tBatuk-.3)P('SURUH BATUK KENCANG',610,34,C.GRN,'#06210f',fin(t,tBatuk-.3))}},
   // jangan minum, jangan dikorek -> makin masuk
   {t0:tJangan,d3:(t,lt)=>{if(t<tMasuk-0.3){show(B.street,B.skySun,B.cloudsG,glass,finger,...xs);glass.scale.setScalar(2.2);glass.position.set(-0.45,1.4,0);finger.position.set(0.45,1.4,0);finger.rotation.set(0,-0.6,0);finger.scale.setScalar(1.3);
