@@ -1432,6 +1432,78 @@
    "video": "episodes/e76-tersedak-minum/e76-tersedak-minum-v2.mp4",
    "zernio_post": "6b1ae56ff7e4be10da3f3edb",
    "buffer_draft": "6b1ae575d837fce5e69040c2"
+  },
+  {
+   "id": "e77-es-puter-garam",
+   "title": "Es Puter Kok Ditaburin Garam? 🍦",
+   "scheduled_utc": "2026-12-18T04:30:00Z",
+   "playlist": "PLEn34xx9OngY",
+   "style": "blocky + wajah kecil + caption bold",
+   "format": "kok bisa (topik berbukti viral 15 Des)",
+   "music": "backsound v2 penasaran",
+   "video": "episodes/e77-es-puter-garam/e77-es-puter-garam-v2.mp4",
+   "zernio_post": "6b213a82a9c6b1e0c7abe695",
+   "buffer_post": "6b213a8d4cf9744b83be947f"
+  },
+  {
+   "id": "e78-pelat-depan-kereta",
+   "title": "Pelat Besi Depan Kereta Buat Apa? 🚆",
+   "scheduled_utc": "2026-12-18T10:00:00Z",
+   "playlist": "PLEn34xx9OngY",
+   "style": "blocky + wajah kecil + caption bold",
+   "format": "kok bisa (topik berbukti viral 15 Des)",
+   "music": "backsound v2 tegang",
+   "video": "episodes/e78-pelat-depan-kereta/e78-pelat-depan-kereta-v2.mp4",
+   "zernio_post": "6b213cb0f52bde6f61c41241",
+   "buffer_post": "6b213cb6ca9abb0f9aba71aa"
+  },
+  {
+   "id": "e79-pahit-sikat-gigi",
+   "title": "Habis Sikat Gigi, Jus Jeruk Jadi Pahit? 🍊",
+   "scheduled_utc": "2026-12-19T04:30:00Z",
+   "playlist": "PLEn34xx9OngY",
+   "style": "blocky + wajah kecil + caption bold",
+   "format": "kok bisa (topik berbukti viral 15 Des)",
+   "music": "backsound v2 penasaran",
+   "video": "episodes/e79-pahit-sikat-gigi/e79-pahit-sikat-gigi-v2.mp4",
+   "zernio_post": "6b213cd3a6316da7b80609c1",
+   "buffer_post": "6b213cd86c0e11a1a2bbb26c"
+  },
+  {
+   "id": "e80-koin-gerigi",
+   "title": "Kenapa Pinggir Koin Bergerigi? 🪙",
+   "scheduled_utc": "2026-12-19T10:00:00Z",
+   "playlist": "PLEn34xx9OngY",
+   "style": "blocky + wajah kecil + caption bold",
+   "format": "kok bisa (topik berbukti viral 15 Des)",
+   "music": "backsound v2 sains",
+   "video": "episodes/e80-koin-gerigi/e80-koin-gerigi-v2.mp4",
+   "zernio_post": "6b213cf318a31dd34c2fc256",
+   "buffer_post": "6b213cf92944e5d2deebedd6"
+  },
+  {
+   "id": "e81-nasi-goreng-gerobak",
+   "title": "Nasgor Gerobak Kok Lebih Enak? 🍳",
+   "scheduled_utc": "2026-12-20T04:30:00Z",
+   "playlist": "PLUs2Z4nPgZDo",
+   "style": "blocky + wajah kecil + caption bold",
+   "format": "kok bisa (topik berbukti viral 15 Des)",
+   "music": "backsound v2 penasaran",
+   "video": "episodes/e81-nasi-goreng-gerobak/e81-nasi-goreng-gerobak-v2.mp4",
+   "zernio_post": "6b213ebaf1705c1381a81f7d",
+   "buffer_post": "6b213ec0beb2ad90ce49fc7f"
+  },
+  {
+   "id": "e82-lubang-gembok",
+   "title": "Lubang Kecil di Bawah Gembok Buat Apa? 🔒",
+   "scheduled_utc": "2026-12-20T10:00:00Z",
+   "playlist": "PLEn34xx9OngY",
+   "style": "blocky + wajah kecil + caption bold",
+   "format": "kok bisa (topik berbukti viral 15 Des)",
+   "music": "backsound v2 sains",
+   "video": "episodes/e82-lubang-gembok/e82-lubang-gembok-v2.mp4",
+   "zernio_post": "6b213fe5c835ae4e97d3c72c",
+   "buffer_post": "6b213feb6a77e6ef654468b7"
   }
  ],
  "pilots": [
