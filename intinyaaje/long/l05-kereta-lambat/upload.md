@@ -1,6 +1,6 @@
 # l05 — Kenapa Kereta Kita Mentok 120 km/jam, Whoosh Bisa 350?
 - Video panjang 3D blocky 1920x1080, 8 bab, suara Gemini Puck (gaya dokumenter hangat), musik orisinal (compose.py "penasaran").
-- Jadwal: YouTube via Zernio, Minggu 20 Des 2026 19:00 WIB, playlist Video Panjang (PLD35Ho9nyfYQ), synthetic media: ya, kategori 27.
+- Jadwal: YouTube via Zernio post 6b22631039a9bbb43d7aa091, Minggu 20 Des 2026 19:00 WIB, durasi 7:57, playlist Video Panjang (PLD35Ho9nyfYQ), synthetic media: ya, kategori 27.
 - Bab: pembuka · rel 1867 & 1.067 mm · rel sempit vs stabil · tikungan · perlintasan sebidang & jarak rem · rel dipakai bareng · kenapa nggak dilebarin · intinya.
 - Tanpa timestamp di deskripsi (aturan 19 Nov).
 
