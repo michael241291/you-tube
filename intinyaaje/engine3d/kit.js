@@ -49,9 +49,10 @@ export async function makeKit(EP,WORDS,opt={}){
   const cx=W/2+52;const maxW=W-330;let lines=[[]],lw=[0];ws.forEach((s,j)=>{const w=X.measureText(s).width;const L=lines.length-1;if(lw[L]+w>maxW&&lines[L].length){lines.push([]);lw.push(0)}const L2=lines.length-1;lines[L2].push(j);lw[L2]+=w+sp()});
   const lt=t-(WT(ph[0])-.1);const pop=1+0.12*Math.max(0,1-lt/0.12);
   X.textBaseline='middle';X.lineJoin='round';
-  lines.forEach((ln,li)=>{const tw=ln.reduce((a,j)=>a+X.measureText(ws[j]).width,0)+sp()*(ln.length-1);let x=cx-tw/2;if(li==0||x-16<CAPX0)CAPX0=x-16;const yy=y+(li-(lines.length-1)/2)*size*1.12;
-   ln.forEach(j=>{const i=ph[j];const w=X.measureText(ws[j]).width;const act=t>=WT(i)-.05&&t<WORDS[i][2]+.12;X.save();X.translate(x+w/2,yy);const sc=pop*(act?1.08:1);X.scale(sc,sc);
-    X.textAlign='center';X.lineWidth=size*0.22;X.strokeStyle='#000';X.strokeText(ws[j],0,0);X.fillStyle=act?C.YEL:'#fff';X.fillText(ws[j],0,0);X.restore();x+=w+sp()})});
+  lines.forEach((ln,li)=>{const sc=ln.map(j=>{const i=ph[j];return t>=WT(i)-.05&&t<WORDS[i][2]+.12?1.08:1});const wd=ln.map(j=>X.measureText(ws[j]).width);const tw=wd.reduce((a,w,q)=>a+w*sc[q],0)+sp()*(ln.length-1);
+   if(li==0||cx-tw/2-16<CAPX0)CAPX0=cx-tw/2-16;const yy=y+(li-(lines.length-1)/2)*size*1.12;let x=-tw/2;X.save();X.translate(cx,yy);X.scale(pop,pop);
+   ln.forEach((j,q)=>{const w=wd[q]*sc[q];X.save();X.translate(x+w/2,0);X.scale(sc[q],sc[q]);
+    X.textAlign='center';X.lineWidth=size*0.22;X.strokeStyle='#000';X.strokeText(ws[j],0,0);X.fillStyle=sc[q]>1?C.YEL:'#fff';X.fillText(ws[j],0,0);X.restore();x+=w+sp()});X.restore()});
   X.restore();CAPY=y;return k}
  // HOOK besar di detik 0 (tanpa fade-in): lines = [baris putih, baris kuning], hilang di t1
  function hook(lines,t,t1){const a=cl((t1-t)/.25);if(a<=0)return;const pop=1+0.18*Math.max(0,1-t/0.22);const y0=LAND?150:560;

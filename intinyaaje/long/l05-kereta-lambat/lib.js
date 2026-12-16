@@ -3,6 +3,10 @@ import {makeBlk} from '/episodes/_shared/blk.js';
 export function makeLib(K){
  const {THREE,S,add,lerp,ez,cl,rnd}=K;
  const B=makeBlk(K),Bk=B.Bk,M=B.M,box=B.box,o=B.o;
+ // langit ikut kamera + tanah rumput luas (anak dari langit, jadi selalu tampil di adegan luar)
+ for(const sk of [B.skySun,B.skyNight,B.skyRain]){sk.scale.setScalar(4.6);sk.frustumCulled=false;
+  const gr=new THREE.Mesh(new THREE.PlaneGeometry(900/4.6,900/4.6),M('#8cc152',.95));gr.rotation.x=-Math.PI/2;gr.position.y=-0.03/4.6;gr.receiveShadow=true;gr.frustumCulled=false;sk.add(gr);
+  const fol=(r,sc,cam)=>{sk.position.set(cam.position.x,0,cam.position.z);sk.updateMatrixWorld(true)};sk.onBeforeRender=fol;gr.onBeforeRender=fol}
  // rel lurus sepanjang z: gauge dalam meter (1.067 / 1.435), panjang L, mulai z0 ke arah -z
  function track(g=1.067,L=120,z0=40,{ballast=true,col='#b2bec3'}={}){const t=add(new THREE.Group());if(ballast){const b=box(g+1.6,0.12,L,M('#7f8c8d',.9));b.position.set(0,0.06,z0-L/2);t.add(b)}
   for(const x of [-g/2,g/2]){const r=box(0.07,0.12,L,M(col,.3,{metalness:.8}));r.position.set(x,0.18,z0-L/2);t.add(r)}

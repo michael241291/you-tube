@@ -12,9 +12,9 @@ export default async function(K){
  const ride=(t,sp=0.025)=>{const cv=cur.userData.curve;const u=(t*sp)%1;const p=cv.getPointAt(u),g=cv.getTangentAt(u);tr.position.set(p.x,0,p.z);tr.rotation.y=Math.atan2(g.x,g.z);return p};
  return {scenes:[
   {t0:0,noFlash:true,d3:(t,lt)=>{B.day();show(B.skySun,B.cloudsG,cur,hl,tr);const p=ride(t);look([p.x+14,12,p.z+16],[p.x,0.5,p.z-2],1.0)},ov:t=>P('MASALAH 2: TIKUNGAN',140,42,C.DARK,'#fff',fin(t,0.3))},
-  {t0:tPri,d3:(t,lt)=>{show(B.skySun,B.cloudsG,cur,hl,tr);const p=ride(t,0.012);look([p.x-8,4,p.z+6],[p.x,1.2,p.z-3],1.0)},ov:t=>P('JALUR PRIANGAN: MELIUK DI PINGGIR TEBING',140,34,C.GRN,'#06210f',fin(t,tPri+.3))},
+  {t0:tPri,d3:(t,lt)=>{show(B.skySun,B.cloudsG,cur,hl,tr);const p=ride(t,0.012);look([p.x-17,9,p.z+15],[p.x,1,p.z-4],1.0)},ov:t=>P('JALUR PRIANGAN: MELIUK DI PINGGIR TEBING',140,34,C.GRN,'#06210f',fin(t,tPri+.3))},
   {t0:tTaj,d3:(t,lt)=>{show(B.skySun,B.cloudsG,cur,hl,tr,arrows);const p=ride(t,0.01);arrows.position.set(p.x+2,0,p.z);look([p.x,14,p.z+10],[p.x,0,p.z-2],1.0)},ov:t=>P('TIKUNGAN TAJAM: GAYA KE LUAR MAKIN BESAR → WAJIB PELAN',140,30,C.RED,'#fff',fin(t,tTaj+.2))},
   {t0:tPakar,d3:(t,lt)=>{show(B.skySun,B.cloudsG,cur,hl,tr);const p=ride(t,0.02);look([0,40,20],[0,0,-15],1.0)},ov:t=>{P('PAKAR: JALUR BERKELOK = NGGAK BISA FULL 120',140,32,C.DARK,'#fff',fin(t,tPakar+.2));if(t>tKai-.2)P('KAI: ADA RUAS KUAT 160 KM/JAM...',230,32,C.YEL,'#111',fin(t,tKai-.2));if(t>tLeng-.2)P('...TAPI LENGKUNGNYA BELUM IDEAL',320,32,C.RED,'#fff',fin(t,tLeng-.2))}},
-  {t0:tWh,d3:(t,lt)=>{show(B.skySun,B.cloudsG,via,tw,wh,tun,hl);wh.position.set(0,6.3,30-(t-tWh)*14);wh.rotation.y=Math.PI;look([14,10,wh.position.z+6],[0,6,wh.position.z-10],1.0)},ov:t=>{P('WHOOSH: HAMPIR LURUS, JEMBATAN LAYANG & TEROWONGAN',140,32,C.BLU,'#06121f',fin(t,tWh+.3));if(t>tMahal-.2)P('MAHAL = HARGA DARI KECEPATAN',230,34,C.YEL,'#111',fin(t,tMahal-.2))}}
+  {t0:tWh,d3:(t,lt)=>{show(B.skySun,B.cloudsG,via,tw,wh,tun);wh.position.set(0,6.3,30-(t-tWh)*14);wh.rotation.y=Math.PI;look([14,10,wh.position.z+6],[0,6,wh.position.z-10],1.0)},ov:t=>{P('WHOOSH: HAMPIR LURUS, JEMBATAN LAYANG & TEROWONGAN',140,32,C.BLU,'#06121f',fin(t,tWh+.3));if(t>tMahal-.2)P('MAHAL = HARGA DARI KECEPATAN',230,34,C.YEL,'#111',fin(t,tMahal-.2))}}
  ],capStyle:'bold',capY:950,clips:[]};
 }
