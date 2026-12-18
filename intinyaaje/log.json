@@ -1539,6 +1539,48 @@
     "facebook": "6ae30e52b7b59a9a1c6b8ae5"
    },
    "status": "scheduled"
+  },
+  {
+   "ep": "e83-heimlich-komentar",
+   "zernio": "6b249d728f5288bd0c247b01",
+   "buffer": "6b249d7c9ad967ec1ee86d49",
+   "slot_wib": "2026-12-21 11:30",
+   "format": "C balas komentar"
+  },
+  {
+   "ep": "e84-rice-cooker-warm",
+   "zernio": "6b24a1772acecff6108eeb21",
+   "buffer": "6b24a184c0c7ba1de1715f90",
+   "slot_wib": "2026-12-21 17:00",
+   "format": "B uji hitung"
+  },
+  {
+   "ep": "e85-banjir-15-senti",
+   "zernio": "6b24a17ab8daace372358372",
+   "buffer": "6b24a1851944729d88a4ab98",
+   "slot_wib": "2026-12-22 11:30",
+   "format": "D angka"
+  },
+  {
+   "ep": "e86-aspal-bolong",
+   "zernio": "6b24a3c6f88971b12dbae20a",
+   "buffer": "6b24a3d951188606e60d9b60",
+   "slot_wib": "2026-12-22 17:00",
+   "format": "A kok bisa"
+  },
+  {
+   "ep": "e87-krakatau-suara",
+   "zernio": "6b24a3c833d7c82b05cadca6",
+   "buffer": "6b24a3da9ad967ec1eea6d1c (draf)",
+   "slot_wib": "2026-12-23 11:30",
+   "format": "E cerita"
+  },
+  {
+   "ep": "e88-hitung-petir",
+   "zernio": "6b24a3c9863cda079eb15abe",
+   "buffer": "6b24a3da51188606e60d9b61 (draf)",
+   "slot_wib": "2026-12-23 17:00",
+   "format": "A kok bisa"
   }
  ],
  "long": [

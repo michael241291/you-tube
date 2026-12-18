@@ -231,3 +231,4 @@ Biaya suara batch buat ulang 29 Okt: ±7.000 kredit (10 take narasi + 18 take ho
   (3) Panjang divariasikan 25–50 dtk, mood musik & palet adegan berbeda per video.
   (4) Video panjang rutin (target 1/minggu) sebagai bukti riset mendalam.
   (5) Label konten sintetis selalu dicentang. Kalau user kirim rekaman suara/wajah asli, sisipkan di pembuka.
+- (18 Des) Batch pertama aturan anti-template e83–e88 (21–23 Des): e83 C balas komentar "Heimlich" (tanpa kartu), e84 B uji hitung rice cooker warm, e85 D angka 15/30 cm banjir (tanpa kartu), e86 A aspal bolong, e87 E cerita Krakatau 1883 (tanpa kartu), e88 A hitung jarak petir. Data Windsor 9–18 Des: bahaya praktis musim hujan tetap kuat (neduh flyover 4,5 rb, kesetrum 3,3 rb, motor banjir 2,9 rb) → campur dengan kok-bisa. Pelajaran QC: show() di engine itu eksklusif (adegan harus memanggil satu show dengan semua objek); kamera portrait butuh jarak ±2× lebih jauh dari perkiraan. Komentar penonton dibalas lewat Zernio.
