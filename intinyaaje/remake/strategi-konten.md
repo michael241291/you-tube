@@ -246,3 +246,14 @@ Biaya suara batch buat ulang 29 Okt: ±7.000 kredit (10 take narasi + 18 take ho
   (5) Potongan cepat: ganti shot tiap ±1,5–2,5 dtk, kamera selalu sedikit bergerak.
   (6) Subtitle putih sederhana di tengah-bawah; teks layar (pill) seperlunya.
   Penerapan di engine blocky: kamera jauh lebih dekat untuk shot inti, B.studio() latar gradien, wajah blocky lebih besar + tetes keringat/air mata, mode FX aktif.
+
+## UPGRADE VISUAL v2 (20 Des, batch e89–e94)
+- `props.js`: `studio(top,bot)` latar gradien, `podium()`, `carPro()` mobil detail, `chibi(p,1.3)` kepala besar, `drops()` keringat/percikan. Scene return `fx:true` → bloom + grading.
+- GTAO DIMATIKAN: bikin latar gradien belang gelap. Bloom saja.
+- Objek skala 0 + bloom = kotak hitam (NaN). Sembunyikan pakai `visible=false`, skala min 0.01 (helper `sv()`).
+- `B.day()`/`B.night()` me-reset `S.background` → panggil `PR.studio()`/set warna SESUDAHNYA.
+- `pill(s,x,y,…)` vs helper `P(s,y,…)` — jangan campur argumen (pernah bikin teks raksasa hitam).
+- Kamera portrait: close-up 1 orang f≈2.2–2.5 (vektor ±1 m); kabin/potongan lebar 2.6 m perlu jarak ±5–6 m; jangan taruh karakter di antara kamera & objek penting.
+- Cutaway (kabin mobil, potongan tanah) lebih jelas daripada model utuh untuk "lihat bagian dalam".
+- Fakta wajib dicek ulang sebelum TTS: e91 detail UI/IPB & "metode beda" diverifikasi Republika 26–28 Mei 2015.
+- Cek QC whisper klip pendek kalau kata kunci terdengar aneh (e93 "matang", e92 "nyalain" → naskah diubah lalu TTS ulang).

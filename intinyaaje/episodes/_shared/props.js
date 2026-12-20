@@ -25,5 +25,27 @@ export function makeProps(K,B){
  function arrow(col='#ffd23f',len=1){const g=new THREE.Group();const s=box(0.12,len,0.12,M(col,.4,{emissive:col,emissiveIntensity:.25}));s.position.y=len/2;const h=new THREE.Mesh(new THREE.ConeGeometry(0.2,0.35,8),M(col,.4,{emissive:col,emissiveIntensity:.25}));h.position.y=len+0.17;g.add(s,h);return add(g)}
  // batang grafik
  function bar(col){const g=new THREE.Group();const b=box(0.8,1,0.8,M(col,.4));b.position.y=0.5;g.add(b);g.setH=h=>{g.scale.y=Math.max(h,0.001)};return add(g)}
- return {car,tree,strike,boltsOff,st,flow,volcano,arrow,bar,cs};
+
+ // latar studio gradien (gaya explainer): bersih, subjek menonjol
+ const _grad={};function studio(top='#7fd3e6',bot='#2a8fb0'){const k=top+bot;if(!_grad[k]){const cv=document.createElement('canvas');cv.width=4;cv.height=256;const g=cv.getContext('2d');const gr=g.createLinearGradient(0,0,0,256);gr.addColorStop(0,top);gr.addColorStop(1,bot);g.fillStyle=gr;g.fillRect(0,0,4,256);
+  const tx=new THREE.CanvasTexture(cv);tx.colorSpace=THREE.SRGBColorSpace;_grad[k]=tx}S.background=_grad[k]}
+ // mobil detail: lampu, kaca gelap, bemper, spion, velg
+ function carPro(col='#c0392b'){const g=new THREE.Group();const P=M(col,.25,{metalness:.35});const D=M('#1e272e',.15,{metalness:.4});const C=M('#bdc3c7',.3,{metalness:.6});
+  const body=box(2.0,0.42,0.9,P);body.position.y=0.45;const hood=box(0.55,0.08,0.86,P);hood.position.set(0.72,0.69,0);const cab=box(1.05,0.4,0.82,P);cab.position.set(-0.12,0.86,0);
+  const win=box(1.07,0.28,0.84,D);win.position.set(-0.12,0.88,0);const wsF=box(0.04,0.3,0.78,D);wsF.position.set(0.42,0.86,0);wsF.rotation.z=-0.5;
+  const bf=box(0.08,0.16,0.92,C);bf.position.set(1.02,0.34,0);const bb=box(0.08,0.16,0.92,C);bb.position.set(-1.02,0.34,0);
+  g.add(body,hood,cab,win,wsF,bf,bb);
+  for(const z of [-0.32,0.32]){const hl=box(0.04,0.1,0.18,M('#fff7d6',.2,{emissive:'#fff2b0',emissiveIntensity:1.2}));hl.position.set(1.0,0.52,z);const tl=box(0.04,0.1,0.18,M('#ff3b30',.3,{emissive:'#ff2a1a',emissiveIntensity:.8}));tl.position.set(-1.0,0.52,z);
+   const mi=box(0.1,0.08,0.06,P);mi.position.set(0.33,0.78,z*1.5);g.add(hl,tl,mi)}
+  const dl=box(0.012,0.3,0.005,D);dl.position.set(-0.05,0.55,0.452);const dl2=dl.clone();dl2.position.z=-0.452;g.add(dl,dl2);
+  const wh=[];for(const x of [-0.66,0.66])for(const z of [-0.44,0.44]){const w=new THREE.Group();const t=new THREE.Mesh(new THREE.CylinderGeometry(0.22,0.22,0.14,24),M('#111',.85));const r=new THREE.Mesh(new THREE.CylinderGeometry(0.12,0.12,0.15,12),C);w.add(t,r);w.rotation.x=Math.PI/2;w.position.set(x,0.22,z);g.add(w);wh.push(w)}
+  const air=box(1.8,0.6,0.75,new THREE.MeshStandardMaterial({color:'#dff9fb',transparent:true,opacity:0,depthWrite:false}));air.position.y=0.65;g.add(air);
+  g.userData={body,win,air,wh};return cs(g)}
+ // panggung bundar untuk latar studio
+ function podium(col='#f1f2f6',r=3.2){const g=new THREE.Mesh(new THREE.CylinderGeometry(r,r*1.02,0.12,48),M(col,.55));g.position.y=-0.06;g.receiveShadow=true;return cs(add(g))}
+ // kepala lebih besar untuk close-up ekspresif
+ const chibi=(p,s=1.22)=>{p.userData.headG.scale.setScalar(s);return p};
+ // tetes keringat / air mata
+ function drops(n=10,col='#7ed6ff'){return B.burst(n,col,0.035)}
+ return {car,carPro,tree,strike,boltsOff,st,flow,volcano,arrow,bar,cs,studio,chibi,drops,podium};
 }
