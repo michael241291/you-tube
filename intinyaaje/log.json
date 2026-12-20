@@ -1581,6 +1581,48 @@
    "buffer": "6b24a3da51188606e60d9b61 (draf)",
    "slot_wib": "2026-12-23 17:00",
    "format": "A kok bisa"
+  },
+  {
+   "ep": "e89-telur-palsu",
+   "wib": "2026-12-24 11:30",
+   "zernio": "6b273eb122c138d3e1915c2e",
+   "buffer": "6b273ebf544619e160d923af",
+   "visual": "v2 fx"
+  },
+  {
+   "ep": "e90-mobil-tenggelam",
+   "wib": "2026-12-24 17:00",
+   "zernio": "6b2745993210d13764154239",
+   "buffer": "6b2745a2425e7504c478b62d",
+   "visual": "v2 fx"
+  },
+  {
+   "ep": "e91-beras-plastik",
+   "wib": "2026-12-25 11:30",
+   "zernio": "6b27486af6d83c0c94bd78b5",
+   "buffer": "6b274873cdca2b4c2a5749ab (draf)",
+   "visual": "v2 fx"
+  },
+  {
+   "ep": "e92-banjir-mcb",
+   "wib": "2026-12-25 17:00",
+   "zernio": "6b2741b9a32d183992ab74c8",
+   "buffer": "6b2741c8ba690c34a1160ecd (draf)",
+   "visual": "v2 fx"
+  },
+  {
+   "ep": "e93-ayam-hormon",
+   "wib": "2026-12-26 11:30",
+   "zernio": "6b2741bb9b4b5a0269a2bd81",
+   "buffer": "6b2741c9cdca2b4c2a5522e4 (draf)",
+   "visual": "v2 fx"
+  },
+  {
+   "ep": "e94-gunung-padang",
+   "wib": "2026-12-26 17:00",
+   "zernio": "6b27438b18fa7d2686d57848",
+   "buffer": "6b274394c7a6e541bd06e050 (draf)",
+   "visual": "v2 fx"
   }
  ],
  "long": [
