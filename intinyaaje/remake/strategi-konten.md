@@ -232,3 +232,9 @@ Biaya suara batch buat ulang 29 Okt: ±7.000 kredit (10 take narasi + 18 take ho
   (4) Video panjang rutin (target 1/minggu) sebagai bukti riset mendalam.
   (5) Label konten sintetis selalu dicentang. Kalau user kirim rekaman suara/wajah asli, sisipkan di pembuka.
 - (18 Des) Batch pertama aturan anti-template e83–e88 (21–23 Des): e83 C balas komentar "Heimlich" (tanpa kartu), e84 B uji hitung rice cooker warm, e85 D angka 15/30 cm banjir (tanpa kartu), e86 A aspal bolong, e87 E cerita Krakatau 1883 (tanpa kartu), e88 A hitung jarak petir. Data Windsor 9–18 Des: bahaya praktis musim hujan tetap kuat (neduh flyover 4,5 rb, kesetrum 3,3 rb, motor banjir 2,9 rb) → campur dengan kok-bisa. Pelajaran QC: show() di engine itu eksklusif (adegan harus memanggil satu show dengan semua objek); kamera portrait butuh jarak ±2× lebih jauh dari perkiraan. Komentar penonton dibalas lewat Zernio.
+- (20 Des, user: "yang penting ceritanya nyambung ya jangan ai slop") **ATURAN HOOK & CERITA (mulai e89).** Data 20 Nov–17 Des: views/hari datar 2,5–5 rb; engaged views cuma ±50% dari views (setengah penonton swipe di detik awal), padahal yang bertahan nonton 60–85%. Jadi:
+  (1) Detik 0–1.5 = KEJADIAN yang bergerak (orang tersedak, mobil hanyut, petir), bukan adegan diam/judul; suara mulai di detik 0; pertanyaan besar di layar.
+  (2) Cerita harus nyambung satu alur: satu tokoh/situasi dari awal sampai akhir (masalah → kenapa → jawaban), bukan potongan fakta lepas. Tiap kalimat narasi = adegan yang menunjukkan hal itu.
+  (3) KPI utama: rasio engaged_views/views per video (target 65–70%), dicek mingguan via Windsor.
+  (4) Topik: bahaya sehari-hari musim hujan + "hoaks dibongkar" (telur palsu, beras plastik, dll.) dengan sumber jelas; jangan menyebarkan konspirasi.
+  (5) Kalau user kirim rekaman suara asli 2–3 dtk, pakai sebagai pembuka.
