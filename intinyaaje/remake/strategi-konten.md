@@ -238,3 +238,11 @@ Biaya suara batch buat ulang 29 Okt: ±7.000 kredit (10 take narasi + 18 take ho
   (3) KPI utama: rasio engaged_views/views per video (target 65–70%), dicek mingguan via Windsor.
   (4) Topik: bahaya sehari-hari musim hujan + "hoaks dibongkar" (telur palsu, beras plastik, dll.) dengan sumber jelas; jangan menyebarkan konspirasi.
   (5) Kalau user kirim rekaman suara asli 2–3 dtk, pakai sebagai pembuka.
+- (20 Des, user izinkan riset inspirasi lewat browser) **INSPIRASI VISUAL dari Shorts animasi 3D teratas (Zack D. Films dkk., 10–33 jt views):**
+  (1) Subjek MEMENUHI layar: close-up wajah/tangan/bagian tubuh, bukan tokoh kecil di adegan lebar. Wide shot hanya sesekali untuk konteks.
+  (2) Ekspresi berlebihan & jelas: kaget, sakit, nangis, keringat — penonton paham emosinya dalam 0,5 detik.
+  (3) Latar bersih (gradien polos teal/biru) saat menjelaskan, supaya subjek menonjol; latar ramai hanya untuk adegan kejadian.
+  (4) Tunjukkan "bagian dalam" yang biasanya tak terlihat (tenggorokan, mesin, lapisan aspal) sebagai close-up.
+  (5) Potongan cepat: ganti shot tiap ±1,5–2,5 dtk, kamera selalu sedikit bergerak.
+  (6) Subtitle putih sederhana di tengah-bawah; teks layar (pill) seperlunya.
+  Penerapan di engine blocky: kamera jauh lebih dekat untuk shot inti, B.studio() latar gradien, wajah blocky lebih besar + tetes keringat/air mata, mode FX aktif.
