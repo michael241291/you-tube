@@ -79,5 +79,5 @@ export default async function(K){
     bowl.position.set(0,0.98,0.1);bowlB.position.set(0,0.915,0.1);yolk.position.set(0,0.975,0.1);yolk.scale.set(1,0.85,1);look([0.6,1.7,1.9],[0,1.25,-0.2],2.4)},
    ov:t=>{if(t<tAneh-.3){txt('SIAPA YANG BENER?',W/2,470,62,'#fff',{a:fin(t,tSiapa)});txt('KITA CARI INTINYA!',W/2,560,70,C.YEL,{a:fin(t,T('kita cari')-.1)})}}}
  ];
- return {scenes,capStyle:'bold',capY:1250,fx:true,cardAt:tAneh-0.2,card:['ISU TELUR PALSU SUDAH DIUJI LAB','HASILNYA: TIDAK ADA TELUR PALSU','CEK DULU SEBELUM SHARE'],clips:[]};
+ return {scenes,capStyle:'bold',capY:1250,fx:true,life:true,cardAt:tAneh-0.2,card:['ISU TELUR PALSU SUDAH DIUJI LAB','HASILNYA: TIDAK ADA TELUR PALSU','CEK DULU SEBELUM SHARE'],clips:[]};
 }

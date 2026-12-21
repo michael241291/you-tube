@@ -6,9 +6,9 @@ export function makeBlocky(K){
  const box=(w,h,d,mat)=>{const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat);m.castShadow=true;m.receiveShadow=true;return m};
  // ---------- wajah 2D (canvas) per ekspresi
  const FACE={};
- function drawFace(skin,expr){const key=skin+expr;if(FACE[key])return FACE[key];const cv=document.createElement('canvas');cv.width=cv.height=256;const g=cv.getContext('2d');
+ function drawFace(skin,expr,blink=false){const key=skin+expr+(blink?'_b':'');if(FACE[key])return FACE[key];const cv=document.createElement('canvas');cv.width=cv.height=256;const g=cv.getContext('2d');
   g.fillStyle=skin;g.fillRect(0,0,256,256);g.lineCap='round';g.lineJoin='round';
-  const eye=(x,y,rx,ry,look=0)=>{g.fillStyle='#fff';g.beginPath();g.ellipse(x,y,rx,ry,0,0,7);g.fill();g.fillStyle='#111';g.beginPath();g.ellipse(x+look,y+2,rx*0.55,ry*0.62,0,0,7);g.fill();g.fillStyle='#fff';g.beginPath();g.arc(x+look-rx*0.18,y-ry*0.2,rx*0.16,0,7);g.fill()};
+  const eye=(x,y,rx,ry,look=0)=>{if(blink){g.strokeStyle='#111';g.lineWidth=8;g.beginPath();g.moveTo(x-rx,y+2);g.quadraticCurveTo(x,y+ry*0.55,x+rx,y+2);g.stroke();g.strokeStyle='#2a1a10';return}g.fillStyle='#fff';g.beginPath();g.ellipse(x,y,rx,ry,0,0,7);g.fill();g.fillStyle='#111';g.beginPath();g.ellipse(x+look,y+2,rx*0.55,ry*0.62,0,0,7);g.fill();g.fillStyle='#fff';g.beginPath();g.arc(x+look-rx*0.18,y-ry*0.2,rx*0.16,0,7);g.fill()};
   const brow=(x1,y1,x2,y2,w=9)=>{g.strokeStyle='#2a1a10';g.lineWidth=w;g.beginPath();g.moveTo(x1,y1);g.lineTo(x2,y2);g.stroke()};
   const blush=()=>{g.fillStyle='rgba(255,110,110,.35)';g.beginPath();g.ellipse(62,165,20,11,0,0,7);g.ellipse(194,165,20,11,0,0,7);g.fill()};
   g.strokeStyle='#2a1a10';g.lineWidth=8;
@@ -40,8 +40,20 @@ export function makeBlocky(K){
   for(const a of [aL,aR]){const hnd=box(0.19,0.14,0.2,sk);hnd.position.y=-0.6;a.add(hnd)}
   const lL=limb(0.26,0.6,0.28,M(pants),0.14,0.7),lR=limb(0.26,0.6,0.28,M(pants),-0.14,0.7);
   for(const l of [lL,lR]){const s=box(0.27,0.1,0.32,M(shoes));s.position.set(0,-0.63,0.02);l.add(s)}
-  g.userData={headG,head,faceMat,skin,aL,aR,lL,lR,torso,expr:'normal'};return g}
- function expr(p,e){const u=p.userData;if(u.expr===e)return;u.expr=e;u.faceMat.map=drawFace(u.skin,e);u.faceMat.needsUpdate=true}
+  g.userData={headG,head,faceMat,skin,aL,aR,lL,lR,torso,expr:'normal',exprT:-9,ph:PEOPLE.length*1.37};PEOPLE.push(g);return g}
+ function expr(p,e){const u=p.userData;if(u.expr===e)return;u.expr=e;u.exprT=window.__T||0;u.blink=false;u.faceMat.map=drawFace(u.skin,e);u.faceMat.needsUpdate=true}
+ // ---------- "hidup": napas, kedip, mantul saat ganti ekspresi, lompat kecil saat kaget, kepala goyang. Dipanggil page tiap frame (D.life).
+ const PEOPLE=[];const BLINKABLE={normal:1,senang:1,bingung:1,marah:1,takut:1,sakit:1};
+ function life(t){for(const g of PEOPLE){if(!g.visible)continue;const u=g.userData;
+   const bl=!!BLINKABLE[u.expr]&&((t+u.ph)%3.6)<0.13;if(bl!==!!u.blink){u.blink=bl;u.faceMat.map=drawFace(u.skin,u.expr,bl);u.faceMat.needsUpdate=true}
+   const dt=t-u.exprT;const k=dt>=0&&dt<0.5?Math.exp(-dt*8)*Math.sin(dt*28):0;
+   if(!u.bs||!g.scale.equals(u.lastS))u.bs=g.scale.clone();const br=0.012*Math.sin(t*2.4+u.ph);
+   g.scale.set(u.bs.x*(1-0.05*k),u.bs.y*(1+br+0.09*k),u.bs.z*(1-0.05*k));u.lastS=g.scale.clone();
+   const hop=u.expr==='kaget'&&dt>=0&&dt<0.32?0.14*Math.sin(Math.PI*dt/0.32):0;
+   if(u.lastY===undefined||g.position.y!==u.lastY)u.baseY=g.position.y;g.position.y=u.baseY+hop;u.lastY=g.position.y;
+   const hz=0.05*Math.sin(t*1.3+u.ph)+(u.expr==='bingung'?0.12:0);
+   if(u.lastHZ===undefined||u.headG.rotation.z!==u.lastHZ)u.baseHZ=u.headG.rotation.z;u.headG.rotation.z=u.baseHZ+hz;u.lastHZ=u.headG.rotation.z}}
+ window.__lifeAll=life;
  function pose(p,{aL=0,aR=0,aLz=0,aRz=0,lL=0,lR=0,head=0,headZ=0,lean=0}={}){const u=p.userData;u.aL.rotation.set(aL,0,aLz);u.aR.rotation.set(aR,0,-aRz);u.lL.rotation.x=lL;u.lR.rotation.x=lR;u.headG.rotation.set(0,head,headZ);p.rotation.x=lean}
  function walk(p,t,k=1,sp=7){const s=Math.sin(t*sp)*0.6*k;pose(p,{aL:-s,aR:s,lL:s,lR:-s});p.position.y=Math.abs(Math.sin(t*sp))*0.04*k}
  function idle(p,t,ph=0){const s=Math.sin(t*2+ph);pose(p,{aL:0.05*s,aR:-0.05*s,head:0.15*Math.sin(t*0.9+ph)});p.position.y=0.01*s}

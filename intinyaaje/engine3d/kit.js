@@ -18,7 +18,7 @@ export async function makeKit(EP,WORDS,opt={}){
  const T=(phrase,from=0)=>WT(I(phrase,from));
  const all=[];const add=o=>{S.add(o);all.push(o);return o};
  const show=(...objs)=>all.forEach(o=>o.visible=objs.includes(o));
- const look=(p,t,f=1.75)=>{cam.position.set(t[0]+(p[0]-t[0])*f,t[1]+(p[1]-t[1])*f,t[2]+(p[2]-t[2])*f);cam.lookAt(...t)};
+ let LK=null;const look=(p,t,f=1.75)=>{cam.position.set(t[0]+(p[0]-t[0])*f,t[1]+(p[1]-t[1])*f,t[2]+(p[2]-t[2])*f);cam.lookAt(...t);LK=new THREE.Vector3(...t)};
  const rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)};
  // ---- overlay
  const oc=document.getElementById('o'),X=oc.getContext('2d');const F="'Poppins',sans-serif";const C={YEL:'#ffd23f',RED:'#ff4d4d',GRN:'#3ddc84',BLU:'#4fb3ff',DARK:'rgba(10,14,22,.85)'};
@@ -62,5 +62,5 @@ export async function makeKit(EP,WORDS,opt={}){
  // kartu INTINYA: tengah atas, di bawah zona UI atas (y>=350)
  function card(lines,t,t0){const a=fin(t,t0,.35);if(a<=0)return false;const cw=LAND?1000:780,cy0=LAND?60:350;X.save();X.globalAlpha=a*.9;X.fillStyle='#0d1018';X.beginPath();X.roundRect(W/2-cw/2,cy0,cw,270,32);X.fill();X.restore();
   pill('INTINYA',W/2,cy0+42,26,C.YEL,'#111',a);const ys=[cy0+108,cy0+165,cy0+230],sz=[42,38,48];lines.forEach((s,i)=>{let size=sz[i];X.save();X.font=`800 ${size}px ${F}`;while(X.measureText(s).width>cw-60&&size>26){size-=2;X.font=`800 ${size}px ${F}`}X.restore();txt(s,W/2,ys[i],size,i==2?C.YEL:'#fff',{a:a*fin(t,t0+.3+.6*i)})});return true}
- return {LAND,THREE,R,S,cam,sun,W,H,X,C,F,lerp,cl,ez,L3,WT,I,T,add,all,show,look,rnd,fin,txt,pill,photo,vign,captions,captionsBold,face,card,hook,loadImg,IMG,setFaceRules:r=>faceRules=r.concat(faceRules),EP,WORDS};
+ return {lastLook:()=>LK,LAND,THREE,R,S,cam,sun,W,H,X,C,F,lerp,cl,ez,L3,WT,I,T,add,all,show,look,rnd,fin,txt,pill,photo,vign,captions,captionsBold,face,card,hook,loadImg,IMG,setFaceRules:r=>faceRules=r.concat(faceRules),EP,WORDS};
 }
