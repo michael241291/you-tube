@@ -6,7 +6,7 @@ export default async function(K){
  const B=makeBlk(K),Bk=B.Bk,M=B.M,box=B.box;const PR=makeProps(K,B);
  const pod=PR.podium('#f5f6fa',3.6);
  // bukit berundak dengan batu kolom
- const bukit=add(new THREE.Group());{const gr=new THREE.Mesh(new THREE.CircleGeometry(40,48),M('#3d6b30',.95));gr.rotation.x=-Math.PI/2;gr.receiveShadow=true;bukit.add(gr);const lv=[[4.2,0.9,'#3b6e2c'],[3.3,0.8,'#447a33'],[2.4,0.7,'#4e853a'],[1.5,0.55,'#588f42']];let y=0;lv.forEach(([r,h,c],i)=>{const m=new THREE.Mesh(new THREE.CylinderGeometry(r*0.92,r,h,10),M(c,.9));m.position.y=y+h/2;m.receiveShadow=true;bukit.add(m);
+ const bukit=add(new THREE.Group());{const gr=new THREE.Mesh(new THREE.CircleGeometry(40,48),M('#2a4f22',.95));gr.rotation.x=-Math.PI/2;gr.receiveShadow=true;bukit.add(gr);const lv=[[4.2,0.9,'#2c5822'],[3.3,0.8,'#335f27'],[3.0*0.8,0.7,'#3a682d'],[1.5,0.55,'#427132']];let y=0;lv.forEach(([r,h,c],i)=>{const m=new THREE.Mesh(new THREE.CylinderGeometry(r*0.92,r,h,10),M(c,.9));m.position.y=y+h/2;m.receiveShadow=true;bukit.add(m);
    const n=10+i*3;for(let j=0;j<n;j++){const a=j/n*6.28+i;const rr=r*0.7*rnd(j*7+i);const st=box(0.12,0.12,0.5+rnd(j)*0.3,M('#5d6d7e',.8));st.position.set(Math.cos(a)*rr,y+h+0.06,Math.sin(a)*rr);st.rotation.y=rnd(j*3)*3;bukit.add(st)}
    y+=h});
   const tr=[];for(let i=0;i<14;i++){const a=i/14*6.28;const t=PR.tree();t.position.set(Math.cos(a)*4.6,0,Math.sin(a)*4.6);t.scale.setScalar(0.9+rnd(i)*0.4);bukit.add(t)}}
@@ -59,5 +59,5 @@ export default async function(K){
   {t0:tSiapa,d3:(t)=>{alam();bukit.position.set(0,0,0);bukit.scale.setScalar(1);const a=(t-tSiapa)*0.12;look([Math.sin(a)*8,5.5,Math.cos(a)*10],[0,1.2,0],1.4)},
    ov:t=>{if(t<tGP-.3){txt('SIAPA YANG BENER?',W/2,470,62,'#fff',{a:fin(t,tSiapa)});txt('KITA CARI INTINYA!',W/2,560,70,C.YEL,{a:fin(t,T('kita cari')-.1)})}}}
  ];
- return {scenes,capStyle:'bold',capY:1250,fx:true,cardAt:tGP-0.2,card:['SITUS MEGALITIK TERBESAR ASIA TENGGARA','ARTIKEL "PIRAMIDA 27.000 TAHUN" DITARIK','PIRAMIDA TERTUA? BELUM TERBUKTI'],clips:[]};
+ return {scenes,capStyle:'bold',capY:1250,fx:true,life:true,cardAt:tGP-0.2,card:['SITUS MEGALITIK TERBESAR ASIA TENGGARA','ARTIKEL "PIRAMIDA 27.000 TAHUN" DITARIK','PIRAMIDA TERTUA? BELUM TERBUKTI'],clips:[]};
 }
