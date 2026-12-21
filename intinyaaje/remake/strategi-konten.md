@@ -257,3 +257,10 @@ Biaya suara batch buat ulang 29 Okt: ±7.000 kredit (10 take narasi + 18 take ho
 - Cutaway (kabin mobil, potongan tanah) lebih jelas daripada model utuh untuk "lihat bagian dalam".
 - Fakta wajib dicek ulang sebelum TTS: e91 detail UI/IPB & "metode beda" diverifikasi Republika 26–28 Mei 2015.
 - Cek QC whisper klip pendek kalau kata kunci terdengar aneh (e93 "matang", e92 "nyalain" → naskah diubah lalu TTS ulang).
+
+## KARAKTER HIDUP v3 (21 Des)
+- Scene return `life:true` → tiap frame `blocky.life(t)`: kedip (tiap ±3,6 dtk), napas (skala y ±1,2%), mantul squash-stretch saat ekspresi ganti, lompat kecil saat 'kaget', kepala miring pelan (lebih miring saat 'bingung').
+- Kamera: dorong pelan 7% per adegan + goyang tangan halus (page.html). Adegan yang tak boleh bergerak: `noPush:true`.
+- Hati-hati: dorongan 7% memotong benda di tepi kalau shot sudah pas-pasan (e91 tabung lab) → beri ruang lebih atau `noPush`.
+- Seperempat bawah layar (y ≥ 1400) tertutup UI Shorts, jadi area kosong di bawah bukan masalah.
+- Batch e89–e94 dirender ulang jadi -v3 dan media di Zernio + Buffer sudah diganti.
