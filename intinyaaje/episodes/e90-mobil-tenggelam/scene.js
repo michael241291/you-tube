@@ -77,5 +77,5 @@ export default async function(K){
     [budi,anak].forEach(p=>{Bk.pose(p,{aR:-2.6*Math.max(0,Math.sin(t*4)),aRz:0.3});Bk.expr(p,'senang')});ok.position.set(-1.2,2.5,2.9);sv(ok,ez(cl((t-tSiapa-0.3)/0.3)),0.45);look([-0.6,1.8,6.2],[-1.0,1.5,2.4],2.0)},
    ov:t=>{if(t<tSab2-.3){txt('SIAPA YANG BENER?',W/2,470,62,'#fff',{a:fin(t,tSiapa)});txt('KITA CARI INTINYA!',W/2,560,70,C.YEL,{a:fin(t,T('kita cari')-.1)})}}}
  ];
- return {scenes,capStyle:'bold',capY:1250,fx:true,cardAt:tSab2-0.2,card:['MOBIL TENGGELAM: KELUAR LEWAT JENDELA','SABUK, JENDELA, ANAK, KELUAR','WAKTUNYA SEKITAR 1 MENIT'],clips:[]};
+ return {scenes,capStyle:'bold',capY:1250,fx:true,life:true,cardAt:tSab2-0.2,card:['MOBIL TENGGELAM: KELUAR LEWAT JENDELA','SABUK, JENDELA, ANAK, KELUAR','WAKTUNYA SEKITAR 1 MENIT'],clips:[]};
 }
