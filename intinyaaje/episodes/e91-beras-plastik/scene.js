@@ -69,5 +69,5 @@ export default async function(K){
     look([0.9,2.6,2.2],[0.1,1.4,-0.4],2.4)},
    ov:t=>{if(t<tSampai-.3){txt('SIAPA YANG BENER?',W/2,470,62,'#fff',{a:fin(t,tSiapa)});txt('KITA CARI INTINYA!',W/2,560,70,C.YEL,{a:fin(t,T('kita cari')-.1)})}}}
  ];
- return {scenes,capStyle:'bold',capY:1250,fx:true,cardAt:tSampai-0.2,card:['1 LAB POSITIF, 4 LAB NEGATIF','KASUS DITUTUP NOVEMBER 2015','BERAS PLASTIK BELUM PERNAH TERBUKTI'],clips:[]};
+ return {scenes,capStyle:'bold',capY:1250,fx:true,life:true,cardAt:tSampai-0.2,card:['1 LAB POSITIF, 4 LAB NEGATIF','KASUS DITUTUP NOVEMBER 2015','BERAS PLASTIK BELUM PERNAH TERBUKTI'],clips:[]};
 }
