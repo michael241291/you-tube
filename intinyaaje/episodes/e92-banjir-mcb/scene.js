@@ -33,7 +33,7 @@ export default async function(K){
  const scenes=[
   // 0: kaki basah — air sudah di mata kaki, kipas terendam
   {t0:0,noFlash:true,d3:(t)=>{rumah(lerp(0.08,0.16,cl(t/3)),true,ani,kipas);kipasAt();kipas.userData.bl.rotation.z=t*12;ani.position.set(0.5,0,0.6);ani.rotation.y=-0.4;Bk.pose(ani,{head:-0.3+0.1*Math.sin(t*2)});Bk.expr(ani,t>1.8?'kaget':'tidur');
-    const k=ez(cl(t/2.6));look([lerp(1.4,1.0,k),lerp(1.0,1.9,k),lerp(2.8,3.8,k)],[0.1,lerp(0.55,1.1,k),0.5],lerp(1.45,1.7,k))},
+    const k=ez(cl(t/2.6));look([lerp(1.5,1.0,k),lerp(1.4,1.9,k),lerp(3.2,3.8,k)],[0.2,lerp(0.85,1.1,k),0.5],lerp(1.55,1.7,k))},
    ov:t=>{txt('02.00 PAGI',W/2,480,64,'#fff',{a:fin(t,0.1)});if(t>tBanjir-.2)P('BANJIR MASUK RUMAH!',590,48,C.RED,'#fff',fin(t,tBanjir-.2))}},
   // 1: mau cabut kipas — STOP, percikan
   {t0:tCabut,d3:(t)=>{rumah(0.18,true,ani,kipas,zap,stop,colok);kipasAt();kipas.userData.bl.rotation.z=t*12;stop.position.set(-1.6,0.35,-3.15);colok.position.set(-1.6,0.35,-3.05);
@@ -64,5 +64,5 @@ export default async function(K){
     ok.position.set(2.6,2.4,-2.9);sv(ok,ez(cl((t-tSiapa-0.3)/0.3)),0.4);look([1.0,1.8,0.6],[1.6,1.3,-2.7],1.45)},
    ov:t=>{if(t<tAkhir-.3){txt('SIAPA YANG BENER?',W/2,470,62,'#fff',{a:fin(t,tSiapa)});txt('KITA CARI INTINYA!',W/2,560,70,C.YEL,{a:fin(t,T('kita cari')-.1)})}}}
  ];
- return {scenes,capStyle:'bold',capY:1250,fx:true,cardAt:tAkhir-0.2,card:['BANJIR MASUK: MATIKAN MCB DULU','CABUT COLOKAN, NAIKKAN ELEKTRONIK','DARURAT? PLN 123'],clips:[]};
+ return {scenes,capStyle:'bold',capY:1250,fx:true,life:true,cardAt:tAkhir-0.2,card:['BANJIR MASUK: MATIKAN MCB DULU','CABUT COLOKAN, NAIKKAN ELEKTRONIK','DARURAT? PLN 123'],clips:[]};
 }
