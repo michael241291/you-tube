@@ -73,5 +73,5 @@ export default async function(K){
     ok.position.set(0.8,2.3,-0.5);sv(ok,ez(cl((t-tSiapa-0.3)/0.3)),0.4);look([0.4,1.85,2.4],[-0.3,1.45,-0.4],1.85)},
    ov:t=>{if(t<tAkhir-.3){txt('SIAPA YANG BENER?',W/2,470,62,'#fff',{a:fin(t,tSiapa)});txt('KITA CARI INTINYA!',W/2,560,70,C.YEL,{a:fin(t,T('kita cari')-.1)})}}}
  ];
- return {scenes,capStyle:'bold',capY:1250,fx:true,cardAt:tAkhir-0.2,card:['BROILER CEPAT BESAR: BIBIT & PAKAN','HORMON DILARANG UU 18/2009','MASAK AYAM SAMPAI MATANG'],clips:[]};
+ return {scenes,capStyle:'bold',capY:1250,fx:true,life:true,cardAt:tAkhir-0.2,card:['BROILER CEPAT BESAR: BIBIT & PAKAN','HORMON DILARANG UU 18/2009','MASAK AYAM SAMPAI MATANG'],clips:[]};
 }
