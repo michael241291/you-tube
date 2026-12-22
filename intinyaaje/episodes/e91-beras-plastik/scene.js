@@ -48,10 +48,10 @@ export default async function(K){
   {t0:tSatu,d3:(t)=>{lab(xm);tubes.forEach((tb,i)=>tb.visible=i==0);tubes[0].position.set(0,0,0);tubes[0].scale.setScalar(1.8);sv(xm,ez(cl((t-tPos)/0.3)),0.45);xm.position.set(0.55,1.4,0.2);look([0,1.3,2.6],[0,0.75,0],1.7)},
    ov:t=>{P('SUCOFINDO',480,44,C.DARK,'#fff',fin(t,tSatu));if(t>tPos-.2)txt('POSITIF',W/2,600,110,C.RED,{a:fin(t,tPos-.2)})}},
   // 3: lab lain negatif satu per satu
-  {t0:tTapi,d3:(t)=>{lab();const tt=[0,tPus,tBpom,tKdag,tKtan];tubes.forEach((tb,i)=>{const on=i==0||t>tt[i]-.1;tb.userData.lq.material.emissiveIntensity=on?0.6:0.05;tb.visible=true;tb.position.y=i>0&&on?0.06*Math.abs(Math.sin((t-tt[i])*6))*Math.exp(-(t-tt[i])*2):0});look([0,1.4,3.6],[0,0.35,0],1.65)},
+  {t0:tTapi,d3:(t)=>{lab();const tt=[0,tPus,tBpom,tKdag,tKtan];tubes.forEach((tb,i)=>{const on=i==0||t>tt[i]-.1;tb.userData.lq.material.emissiveIntensity=on?0.6:0.05;tb.visible=true;tb.position.y=i>0&&on?0.06*Math.abs(Math.sin((t-tt[i])*6))*Math.exp(-(t-tt[i])*2):0});look([0,1.5,3.6],[0,0.45,0],2.1)},
    ov:t=>{const tt=[0,tPus,tBpom,tKdag,tKtan];labs.forEach((s,i)=>{if(i==0||t>tt[i]-.1){const a=i==0?1:fin(t,tt[i]-.1);pill(`${s}: ${i==0?'POSITIF':'NEGATIF'}`,W/2,450+i*70,30,i==0?C.RED:C.GRN,i==0?'#fff':'#06210f',a)}})}},
   // 4: hasilnya negatif semua
-  {t0:tHasil,d3:(t)=>{lab(ok);sv(ok,ez(cl((t-tHasil-0.3)/0.3)),0.6);ok.position.set(0.5,1.5,0.3);look([0,1.4,3.6],[0,0.35,0],1.65)},
+  {t0:tHasil,d3:(t)=>{lab(ok);sv(ok,ez(cl((t-tHasil-0.3)/0.3)),0.6);ok.position.set(0.5,1.5,0.3);look([0,1.5,3.6],[0,0.45,0],2.1)},
    ov:t=>{txt('4 LAB:',W/2,470,64,'#fff',{a:fin(t,tHasil)});txt('NEGATIF',W/2,570,110,C.GRN,{a:fin(t,tHasil+.3)})}},
   // 5: kirim ke UI & IPB, kasus ditutup
   {t0:tUI,d3:(t)=>{studio('#c7ecee','#535c68',pol,berkas);pol.position.set(-0.55,0,-0.3);pol.rotation.y=0.5;Bk.pose(pol,{aR:-1.3,aRz:0.2});Bk.expr(pol,'normal');berkas.position.set(0.45,0.9,0.2);berkas.rotation.set(1.2,-0.2,0);look([0.2,1.6,3.0],[0,1.2,0],2.3)},
