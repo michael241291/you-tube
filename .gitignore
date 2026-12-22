@@ -28,3 +28,5 @@ intinyaaje/episodes/*/st/
 intinyaaje/episodes/*/fr/
 intinyaaje/long/*/full/*.wav
 intinyaaje/long/*/full/video.mp4
+intinyaaje/engine3d/human/*.bin
+intinyaaje/engine3d/human/index.json
