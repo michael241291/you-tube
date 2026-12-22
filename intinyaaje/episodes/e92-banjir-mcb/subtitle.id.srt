@@ -3,81 +3,97 @@
 Jam dua pagi,
 
 2
-00:00:01,100 --> 00:00:02,790
+00:00:01,120 --> 00:00:02,710
 Ani bangun, kakinya basah.
 
 3
-00:00:02,920 --> 00:00:04,030
+00:00:02,740 --> 00:00:03,910
 Banjir masuk rumah!
 
 4
-00:00:04,180 --> 00:00:05,420
+00:00:04,180 --> 00:00:05,480
 Dia langsung mau cabut kipas yang
 
 5
-00:00:05,420 --> 00:00:08,630
+00:00:05,480 --> 00:00:08,790
 kerendam. Stop! Air itu menghantarkan listrik.
 
 6
-00:00:08,700 --> 00:00:10,530
+00:00:08,880 --> 00:00:10,560
 Menurut PLN, langkah pertama:
 
 7
-00:00:10,640 --> 00:00:12,900
+00:00:10,560 --> 00:00:12,850
 matikan MCB di meteran listrik.
 
 8
-00:00:12,900 --> 00:00:14,520
-Itu pusat aliran listrik ke seluruh
+00:00:13,020 --> 00:00:14,330
+Tapi ada syaratnya:
 
 9
-00:00:14,520 --> 00:00:16,960
-rumah. Baru setelah itu cabut colokan,
+00:00:14,460 --> 00:00:16,360
+tangan, kaki, dan lantai di depan
 
 10
-00:00:16,960 --> 00:00:18,480
-dan naikkan barang elektronik ke tempat
+00:00:16,360 --> 00:00:17,670
+meteran harus kering.
 
 11
-00:00:18,480 --> 00:00:20,800
-yang tinggi. Alat yang sudah terendam?
+00:00:17,920 --> 00:00:19,390
+Kalau meterannya sudah dikepung air,
 
 12
-00:00:20,800 --> 00:00:22,900
-Jangan disentuh. Kalau listrik di sekitar
+00:00:19,640 --> 00:00:21,240
+jangan nekat. Menjauh,
 
 13
-00:00:22,900 --> 00:00:24,560
-belum padam, lapor ke PLN di
+00:00:21,240 --> 00:00:23,040
+lalu telepon PLN di nomor seratus
 
 14
-00:00:24,560 --> 00:00:26,360
-nomor seratus dua puluh tiga.
+00:00:23,040 --> 00:00:24,200
+dua puluh tiga.
 
 15
-00:00:26,360 --> 00:00:27,450
-Setelah banjir surut,
+00:00:24,200 --> 00:00:25,290
+Listrik sudah mati?
 
 16
-00:00:27,620 --> 00:00:28,540
-jangan langsung dinyalakan.
+00:00:25,420 --> 00:00:26,440
+Baru cabut colokan,
 
 17
-00:00:28,540 --> 00:00:30,610
-Pastikan semuanya kering dulu.
+00:00:26,440 --> 00:00:28,220
+dan naikkan barang elektronik ke tempat
 
 18
-00:00:30,980 --> 00:00:32,020
-Siapa yang bener?
+00:00:28,220 --> 00:00:30,230
+yang tinggi. Alat yang sudah terendam?
 
 19
-00:00:32,020 --> 00:00:32,890
-Kita cari intinya!
+00:00:30,400 --> 00:00:32,530
+Jangan disentuh. Setelah banjir surut,
 
 20
-00:00:33,180 --> 00:00:34,070
-Banjir masuk rumah:
+00:00:32,680 --> 00:00:33,750
+jangan langsung dinyalakan.
 
 21
-00:00:34,320 --> 00:00:35,680
-MCB dulu, baru yang lain.
+00:00:33,980 --> 00:00:35,650
+Pastikan semuanya kering dulu.
+
+22
+00:00:35,920 --> 00:00:36,880
+Siapa yang bener?
+
+23
+00:00:36,880 --> 00:00:37,890
+Kita cari intinya!
+
+24
+00:00:38,080 --> 00:00:40,230
+Tempatnya kering, matikan MCB.
+
+25
+00:00:40,260 --> 00:00:41,880
+Sudah kebanjiran, telepon PLN.
