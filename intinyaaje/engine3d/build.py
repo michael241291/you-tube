@@ -10,7 +10,7 @@ for i,c in enumerate(clips):
     fl.append(f"[{i+1}:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,fps=30,setpts=PTS-STARTPTS+{c['t0']:.3f}/TB[c{i}]")
     fl.append(f"{last}[c{i}]overlay=enable='between(t,{c['t0']:.3f},{c['t1']:.3f})':eof_action=pass[b{i}]");last=f'[b{i}]'
 n=len(clips)+1
-inp+=['-framerate','30','-i',f'{E}/fr/f_%05d.png','-i',f'{E}/voice.mp3','-stream_loop','-1','-i',f'{root}/assets/music/{mus}.mp3']
+inp+=['-framerate','30','-i',(f'{E}/fr/f_%05d.jpg' if os.path.exists(f'{E}/fr/f_00000.jpg') else f'{E}/fr/f_%05d.png'),'-i',f'{E}/voice.mp3','-stream_loop','-1','-i',f'{root}/assets/music/{mus}.mp3']
 fl.append(f"{last}[{n}:v]overlay=0:0:format=auto,format=yuv420p[v]")
 fl.append(f"[{n+2}:a]volume=0.2[m];[{n+1}:a]asplit[v1][v2];[m][v2]sidechaincompress=threshold=0.05:ratio=6:attack=20:release=300[md];[v1][md]amix=inputs=2:duration=first:normalize=0,apad[a]")
 cmd=['ffmpeg','-y','-v','error',*inp,'-filter_complex',';'.join(fl),'-map','[v]','-map','[a]','-t',f'{END:.3f}','-c:v','libx264','-preset','veryfast','-crf','20','-c:a','aac','-b:a','192k',out]

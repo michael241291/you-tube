@@ -24,7 +24,7 @@ if(FXQ==='1'||(D.fx&&FXQ!=='0')){const T3=K.THREE;
  COMP.addPass(new ShaderPass({uniforms:{tDiffuse:{value:null}},vertexShader:'varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
   fragmentShader:'uniform sampler2D tDiffuse;varying vec2 vUv;void main(){vec4 c=texture2D(tDiffuse,vUv);float l=dot(c.rgb,vec3(.299,.587,.114));c.rgb=mix(vec3(l),c.rgb,1.12);c.rgb=(c.rgb-.5)*1.05+.5;vec2 d=vUv-.5;c.rgb*=1.-dot(d,d)*0.55;gl_FragColor=c;}'}));}
 
-window.render=(t)=>{const cur=SC.find(s=>t>=s.t0&&t<s.t1)||SC[SC.length-1];const lt=t-cur.t0;
+window.__K=K;window.render=(t)=>{const cur=SC.find(s=>t>=s.t0&&t<s.t1)||SC[SC.length-1];const lt=t-cur.t0;
  window.__T=t;if(cur.d3){cur.d3(t,lt,cur);if(D.life){if(window.__lifeAll)window.__lifeAll(t);const tg=K.lastLook();if(tg&&!cur.noPush){const d=cam.position.distanceTo(tg);const pr=ez(cl(lt/Math.max(0.6,(cur.t1??lt+1)-cur.t0)));cam.translateZ(-d*0.07*pr);cam.translateX(d*0.005*Math.sin(t*1.1));cam.translateY(d*0.004*Math.sin(t*1.7+1))}}const sh=t>=tCard?Math.round((K.LAND?(D.shift??120):150)*ez((t-tCard)/.6)):0;if(sh&&!cur.noShift)cam.setViewOffset(W,H,0,-sh,W,H);else cam.clearViewOffset();if(COMP)COMP.render();else R.render(S,cam)}else R.clear();
  X.clearRect(0,0,W,H);
  if(cur.photo)K.photo(cur.photo,t,cur.t0,cur.t1,{dir:cur.dir||1});
