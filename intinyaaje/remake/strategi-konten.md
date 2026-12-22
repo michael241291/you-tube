@@ -264,3 +264,12 @@ Biaya suara batch buat ulang 29 Okt: ±7.000 kredit (10 take narasi + 18 take ho
 - Hati-hati: dorongan 7% memotong benda di tepi kalau shot sudah pas-pasan (e91 tabung lab) → beri ruang lebih atau `noPush`.
 - Seperempat bawah layar (y ≥ 1400) tertutup UI Shorts, jadi area kosong di bawah bukan masalah.
 - Batch e89–e94 dirender ulang jadi -v3 dan media di Zernio + Buffer sudah diganti.
+
+## ATURAN BARU (22 Des, setelah audit batch e89–e94)
+- KESELAMATAN: untuk topik bahaya, cek GAMBARNYA juga, bukan cuma naskah. e92 v3 memperlihatkan Ani mematikan MCB sambil berdiri di air, padahal CDC & ESFI melarang (jangan sentuh MCB dengan tangan basah / berdiri di air). v4: MCB hanya kalau tangan, kaki, lantai kering; kalau sudah dikepung air → menjauh, telepon PLN 123.
+- DILARANG angka hiasan karangan di layar (e94 v3 punya likes/share palsu). Semua angka di layar harus bersumber.
+- `B.room` default ada di z=-20! Wajib `B.room.position.set(0,0,0)` kalau dipakai, kalau tidak rumahnya jadi miniatur melayang.
+- Malam di dalam rumah: `S.environmentIntensity≈0.34` + PointLight hangat; jangan andalkan B.night() saja.
+- Wajah harus di bawah tumpukan pill (y>720) dan di atas subtitle (y<1200): naikkan target `look()` ±0.4.
+- Contoh kualitas acuan: e92 v4 (ruang berperabot, air bergelombang, barang hanyut) dan e94 v4 (900 batu kolom, pohon instanced, pegunungan).
+- Data 8–19 Des: rata-rata ±3.730 views/hari, engaged/views 52%. Topik teratas: neduh di flyover, nolong orang kesetrum, es puter, motor habis banjir → perbanyak "refleks salah yang bahaya".
