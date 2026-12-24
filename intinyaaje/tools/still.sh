@@ -1,0 +1,1 @@
+cd /home/claude/you-tube/intinyaaje; rm -rf $1/st; rm -f /tmp/m.jpg; node engine3d/render.js $1 $2 2>&1|grep -E "^E|Error|done"; cd $1/st; montage $(ls -v s_*.png) -tile 7x -geometry 420x747+3+3 -quality 88 /tmp/m.jpg

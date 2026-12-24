@@ -91,7 +91,28 @@ def pop():
 def explode():
     t = T(2.2); nz = lp(R.standard_normal(len(t)), 900, 2) * 3
     return np.tanh((nz * np.exp(-t * 2.2) + boom(2.2) * 1.2) * 1.2)
-SFX = dict(boom=boom, whoosh=lambda: whoosh(0.5, True), whoosh_dn=lambda: whoosh(0.45, False), ding=ding, zap=zap, splash=splash,
+def ngorok(d=1.9):
+    # dengkur: gergaji rendah + getar + desis, tarik lalu hembus
+    t = T(d); f = 58 + 16 * np.sin(np.pi * np.clip(t / 1.1, 0, 1)); ph = np.cumsum(f) / SR; saw = 2 * (ph % 1) - 1
+    rattle = .55 + .45 * np.sign(np.sin(2 * np.pi * 23 * t + 2 * np.sin(2 * np.pi * 3 * t)))
+    tarik = np.clip(t / .12, 0, 1) * np.clip((1.05 - t) / .10, 0, 1); hembus = np.clip((t - 1.2) / .1, 0, 1) * np.clip((d - t) / .3, 0, 1)
+    x = bp(saw * rattle + .14 * R.standard_normal(len(t)), 90, 1500) * tarik + bp(R.standard_normal(len(t)), 500, 2600) * hembus * .22
+    return np.tanh(x * 3) * .55
+def tin(d=.22):
+    t = T(d); x = sum(np.sign(np.sin(2 * np.pi * f * t)) * g for f, g in ((1046, .3), (1318, .25))); return lp(x, 5000) * np.minimum(1, t * 200) * np.minimum(1, (d - t) * 60) * .6
+def toet(d=.75):
+    t = T(d); f = 392 * (1 + .012 * np.sin(2 * np.pi * 7 * t)) * (1 - .10 * np.exp(-t * 22)); ph = np.cumsum(f) / SR
+    return lp(2 * (ph % 1) - 1, 3200) * np.minimum(1, t * 40) * np.minimum(1, (d - t) * 14) * .5
+def tok():
+    t = T(.16); return (np.sin(2 * np.pi * 210 * t) * np.exp(-t * 38) + hp(R.standard_normal(len(t)), 1800) * np.exp(-t * 220) * .4) * .9
+def petok():
+    y = []
+    for f0, d in ((620, .09), (680, .09), (900, .26)):
+        t = T(d); f = f0 * (1 + .25 * np.sin(np.pi * t / d)); ph = np.cumsum(f) / SR; y += [bp(2 * (ph % 1) - 1, 500, 3800) * np.sin(np.pi * t / d) * .7, np.zeros(int(.05 * SR))]
+    return np.concatenate(y)
+def letus():
+    t = T(1.3); return lp(R.standard_normal(len(t)), 1800) * np.exp(-t * 7) * 1.1 + hp(R.standard_normal(len(t)), 5000) * (R.random(len(t)) < .012) * np.exp(-t * 2.2) * 2.4
+SFX = dict(ngorok=ngorok, tin=tin, toet=toet, tok=tok, petok=petok, letus=letus, boom=boom, whoosh=lambda: whoosh(0.5, True), whoosh_dn=lambda: whoosh(0.45, False), ding=ding, zap=zap, splash=splash,
            thunder=thunder, hiss=hiss, click=click, clank=clank, pop=pop, explode=explode)
 
 def words(ep):

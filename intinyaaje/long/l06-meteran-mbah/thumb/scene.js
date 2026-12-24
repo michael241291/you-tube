@@ -1,0 +1,4 @@
+import {lib} from '/long/l06-meteran-mbah/lib.js';
+export default async function(K){const {X,W,H}=K;const L=lib(K);const {C,TM,sumi,dul,rt,kam,uji,tr,Y,EXP}=L;
+ const teks=(s,x,y,sz,c,r=0)=>{X.save();X.translate(x,y);X.rotate(r);X.font=`900 ${sz}px Poppins`;X.textAlign='center';X.textBaseline='middle';X.lineJoin='round';X.lineWidth=sz*.26;X.strokeStyle='#23150f';X.strokeText(s,0,0);X.fillStyle=c;X.fillText(s,0,0);X.restore()};
+ return uji([{t0:0,noFlash:true,d3:(t)=>{TM(sumi,dul);EXP(1.45);sumi.set({at:[1.02,.02,1.6],ex:'senyum',dir:-.25,gx:-.4,em:.6,res:2.2},1);dul.set({at:[-.98,.0,1.35],ex:'kaget',dir:.35,gx:.7,hL:[-150,430],hR:[150,430],front:'LR',em:.6,res:2.2},1);tr.meter.scale.setScalar(1.75);tr.meter.position.y=1.32;kam([.10,1.10,1.0],2.15,0,.0,.08)},ov:()=>{teks('100 TAHUN?',W/2,955,205,'#ffcf3f',-.03);teks('SIAPA YANG NGISI?',W/2,112,118,'#fff',.0)}}])}

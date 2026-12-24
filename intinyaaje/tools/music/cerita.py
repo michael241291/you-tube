@@ -5,7 +5,7 @@ import sys,json,os,random
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 from compose import *
-ep=sys.argv[1];rnd=random.Random(int(sys.argv[2]) if len(sys.argv)>2 else 3);J=json.load(open(ep+'/musik.json'));w=words(ep);END=float(json.load(open(ep+'/meta.json'))['END'])
+ep=sys.argv[1];SD=int(sys.argv[2]) if len(sys.argv)>2 else 3;rnd=random.Random(SD);GS=[0,-3,2,4,-1][SD%5];TF=[1,.94,1.07,.90][SD%4];MV=SD%3;J=json.load(open(ep+'/musik.json'));w=words(ep);END=float(json.load(open(ep+'/meta.json'))['END'])
 def tt(x):
     if isinstance(x,(int,float)):return float(x)
     r=find(w,x);assert r is not None,x;return r
@@ -16,7 +16,7 @@ def note(ch,n,t,d,v,lim):
 for t0,m,t1 in B:
     if m=='diam':continue
     if m in('ngendap','lucu'):
-        beat=60/(92 if m=='ngendap' else 116);root=50;pr=[(0,'m'),(0,'m'),(5,'m'),(-5,'M')] if m=='ngendap' else [(0,'M'),(5,'M'),(7,'M'),(0,'M')]
+        beat=60/((92 if m=='ngendap' else 116)*TF);root=50+GS;pr=[(0,'m'),(0,'m'),(5,'m'),(-5,'M')] if m=='ngendap' else [(0,'M'),(5,'M'),(7,'M'),(0,'M')]
         t=t0;b=0
         while t<t1:
             r,q=pr[b%4];R0=root+r;th=3 if q=='m' else 4
@@ -24,18 +24,20 @@ for t0,m,t1 in B:
             for s in(1.5,3.5):                                                                         # aksen
                 for n in(R0+12,R0+12+th,R0+19):note(1,n,t+s*beat,beat*.22,58,t1)
             mel=[(0,24),(.5,24+th),(1,31),(2,30),(2.5,31),(3,24+th)] if b%2==0 else [(0,31),(.75,30),(1.5,24+th),(2.5,24)]
+            if MV==1:mel=[(0,31),(.5,28 if q=='M' else 27),(1,24),(1.75,24),(2.5,26),(3,24+th)] if b%2==0 else [(0,24),(1,19),(1.5,24),(2.5,31),(3.25,24+th)]
+            if MV==2:mel=[(0,24),(.33,26),(.66,24+th),(1.5,31),(2.5,24+th)] if b%2==0 else [(.5,31),(1,33),(1.5,31),(2,24+th),(3,24)]
             for s,n in mel:
                 if rnd.random()<.9:note(2,R0+n-12,t+s*beat*(1+.0),beat*.5,72+rnd.randint(-8,8),t1)
             t+=4*beat;b+=1
     else:
-        beat=60/76;root=55;pr=[(0,'M'),(-3,'m'),(5,'M'),(7,'M')];t=t0;b=0
+        beat=60/(76*TF);root=55+GS;pr=[(0,'M'),(-3,'m'),(5,'M'),(7,'M')];t=t0;b=0
         while t<t1:
             r,q=pr[b%4];R0=root+r;th=3 if q=='m' else 4;c=[R0-12,R0-5,R0,R0+th,R0+7,R0+th]
             for i in range(8):note(3,c[i%6],t+i*beat/2,beat*1.2,64+rnd.randint(-6,6),t1)
             for n in(R0,R0+th,R0+7):note(4,n,t,4*beat*.98,46,t1)
             for s,n in([(0,19),(1.5,16+th-4),(2,12+th),(3,14)] if b%2==0 else [(0,12+th),(2,12)]):note(5,R0+n,t+s*beat,beat*1.3,56,t1)
             t+=4*beat;b+=1
-mus=fluid(ev,{0:45,1:45,2:12,3:24,4:48,5:73},END)
+mus=fluid(ev,{0:[45,32,45][SD%3],1:45,2:[12,13,11,71][SD%4],3:24,4:48,5:73},END)
 n=int(END*SR)
 board=Pedalboard([HighpassFilter(45),PeakFilter(cutoff_frequency_hz=3000,gain_db=-3,q=.8),Reverb(room_size=.4,wet_level=.16,dry_level=.9),Compressor(threshold_db=-18,ratio=2.5,attack_ms=12,release_ms=150),Limiter(threshold_db=-1.5)])
 a=board(mus.astype(np.float32).T.copy(),SR).T;fo=int(1.2*SR);a[-fo:]*=np.linspace(1,0,fo)[:,None];a/=max(1e-6,np.abs(a).max())/.9
@@ -53,6 +55,8 @@ for a0,a1 in J.get('malam',[]):      # jangkrik
     add(a0,c*env(len(x),.3),.030)
 for a0,a1 in J.get('air',[]):        # air dituang
     a0,a1=tt(a0),tt(a1);L=int((a1-a0)*SR);nz=R.standard_normal(L);x=np.arange(L)/SR;y=bp(nz,500,3800)*(.7+.3*np.sin(2*np.pi*7*x)*np.sin(2*np.pi*2.3*x));add(a0,y*env(L),.17)
+for a0,a1 in J.get('hujan',[]):      # hujan
+    a0,a1=tt(a0),tt(a1);L=int((a1-a0)*SR);nz=np.random.default_rng(5).standard_normal((L,2));y=np.stack([bp(nz[:,i],600,7000) for i in (0,1)],1)*(1+.18*np.sin(2*np.pi*.23*np.arange(L)/SR))[:,None];add(a0,y*env(L,.8)[:,None],.060)
 SFX["hiss"]=SFX.get("hiss");
 for k,p,off,g in json.load(open(ep+'/sfx.json')):add(tt(p)+off,SFX[k](),g)
 wavfile.write(ep+'/sfx.wav',SR,(np.clip(s,-1,1)*32767).astype(np.int16));print('ok cerita',END)
