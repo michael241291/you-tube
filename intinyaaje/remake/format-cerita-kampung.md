@@ -1,6 +1,6 @@
 # Format baru @intinyaaje: CERITA KAMPUNG (riset 22 Des 2026)
 
-Status: percobaan. Video pertama e95 "rumah kosong". Aturan di sini mengalahkan aturan naskah dan visual lama kalau bertentangan.
+Status: dipakai untuk semua slot mulai 23 Des 2026 malam (e95 lalu e96–e102). Aturan di sini mengalahkan aturan naskah dan visual lama kalau bertentangan.
 
 ## Kenapa ganti
 Data channel 24 Nov–21 Des: Shorts baru mentok 1–4,5 ribu views, engaged/views ±52%, share hanya belasan dari puluhan ribu views.
@@ -50,6 +50,32 @@ Video teratas: "Kenapa Ada Orang yang Rajin Nyiramin Pohon Mangga Tetangga?" 19,
 - `tools/gemtts/style_cerita.txt`: gaya suara Puck bercerita.
 - `/home/claude/cerita.sh <ep>`: render penuh, ±40 menit untuk 97 detik.
 - Kamera `kam(titik, tinggi bidang, azimut, elevasi, naik)`: satu orang 1,3–1,8; dua orang 3,2; ramai 7+. Kepala di bawah label (y > 520 px).
+
+- `engine3d/cerita.js` (`makeCerita(K)`): pemeran `P.darmi/dul/rt/yati/karyo/sumi/kunti/ayam/warga(i)`, lokasi `lok('pos|warung|sumur|lubang|gang|muka|ruang|tembok')`, `mal/sia/pagi/dalam`, `lab`, `teriak`, `rec`, `lensa` (kaca pembesar), `balon` (pikiran), `ember`, `setBanjir`.
+- `tools/cekfrasa.py episodes/<ep>`: WAJIB sebelum still. Memastikan semua frasa adegan, musik dan efek ada di words.json (kata berulang seperti "petok-petok" harus ditulis utuh).
+- `/home/claude/antri.sh` membaca `/tmp/antri` dan merender berurutan; `/home/claude/rilis.sh <ep> <detik sampul>` membuat sampul, commit, push, cek URL.
+
+## Pelajaran visual (24 Des)
+- Tokoh di samping benda besar (sumur, ember): taruh di DEPAN benda (z lebih besar), kamera geser ke arah tokoh, tinggi bidang 3,9–4,4.
+- Benda yang diceritakan harus kelihatan di frame 0. Pembuka "semua ember" gagal waktu cuma dua ember yang masuk gambar.
+- Bukti cerita wajib digambar: "ada cabenya" harus ada cabe di pipi, bukan cuma wajah kaget.
+- Rekaman dan malam: naikkan em tokoh ke ±0,55 dan exposure 1,4, kalau tidak frame pertama nyaris hitam.
+- Dinding dan air jangan sewarna. Rumah banjir pakai dinding hijau, air cokelat.
+- Bahaya digambar aman: orang di sumur cukup oleng, ledakan cukup bintang kartun, ayam selamat.
+
+## Jadwal cerita pertama
+| Slot WIB | Episode | Ilmu |
+|---|---|---|
+| 23 Des 17:00 | e95 rumah kosong | menyiram cor beton |
+| 24 Des 11:30 | e96 jam pos ronda | (hiburan) |
+| 24 Des 17:00 | e97 ayam sumur | gas beracun di sumur tua |
+| 25 Des 11:30 | e98 bakwan kurang satu | (hiburan) |
+| 25 Des 17:00 | e99 kunci pintu banjir | listrik saat banjir, PLN 123 |
+| 26 Des 11:30 | e100 ember Jumat | jentik DBD, kuras dan sikat mingguan |
+| 26 Des 17:00 | e101 nasi mantul | amilopektin, hoaks beras plastik |
+| 27 Des 11:30 | e102 larang lampu | elpiji bocor |
+
+Data awal e95: 1,8 rb views dalam ±14 jam; video lama 1–1,3 rb setelah lebih lama.
 
 ## Cara menilai
 Bandingkan setelah 3 dan 7 hari: views, engaged/views, share, subscriber. Kalau 5 video cerita pertama tidak mengalahkan rata-rata lama (±2 ribu), evaluasi lagi sebelum lanjut.

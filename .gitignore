@@ -30,3 +30,5 @@ intinyaaje/long/*/full/*.wav
 intinyaaje/long/*/full/video.mp4
 intinyaaje/engine3d/human/*.bin
 intinyaaje/engine3d/human/index.json
+intinyaaje/episodes/*/music.wav
+intinyaaje/episodes/*/sfx.wav
