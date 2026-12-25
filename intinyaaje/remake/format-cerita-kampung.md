@@ -74,8 +74,38 @@ Video teratas: "Kenapa Ada Orang yang Rajin Nyiramin Pohon Mangga Tetangga?" 19,
 | 26 Des 11:30 | e100 ember Jumat | jentik DBD, kuras dan sikat mingguan |
 | 26 Des 17:00 | e101 nasi mantul | amilopektin, hoaks beras plastik |
 | 27 Des 11:30 | e102 larang lampu | elpiji bocor |
+| 27 Des 17:00 | e103 gentong | pancingan video panjang l06 |
+| 28 Des 11:30 | e104 paket beo | beo meniru suara yang sering didengar |
+| 28 Des 17:00 | e105 toa ngorok | sleep apnea |
+| 29 Des 11:30 | e106 timbangan 52 kilo | berat badan naik turun ±2 kg sehari |
+| 29 Des 17:00 | e107 alarm motor | tikus bersarang di motor matic, sensor getar alarm |
+| 30 Des 11:30 | e108 amplop kunci | (hiburan) |
+| 30 Des 17:00 | e109 tahun baru telat | (hangat) |
 
-Data awal e95: 1,8 rb views dalam ±14 jam; video lama 1–1,3 rb setelah lebih lama.
+Data 25 Des: e96 5,2 rb dalam 26 jam (87 suka, 5 komentar); e95 2,3 rb; e97 1,9 rb dalam 20 jam; e98 1 rb dalam 2 jam. Pembanding gaya lama: 1,0-1,8 rb setelah 3-5 hari.
+
+## Video panjang cerita kampung (mulai 27 Des, Minggu + Rabu 19:00 WIB)
+- Alasan: video panjang penjelasan kita cuma 300-an views. Cerita kampung panjang channel lain (@lorongsebelas, @konon) 0,7-3,1 juta.
+- Satu cerita utuh 1.000-1.200 kata, 8 bagian internal c0..c7, 8-9 menit. Bagian tidak pernah ditampilkan ke penonton.
+- Susunan: teka-teki di kalimat pertama; tiap bagian satu petunjuk yang masuk akal; alasan sebenarnya terbuka di sekitar 60%; bagian paling haru di 80%; semua petunjuk kecil dibayar di akhir; baris terakhir lucu atau hangat.
+- Tiap video panjang ditemani satu Shorts pancingan di hari yang sama jam 17:00 yang menyisakan satu pertanyaan.
+- Tutup lubang logika di naskah (contoh: anaknya menelepon tiap minggu dan bertanya soal surat).
+- l06 "meteran Mbah Sumi" (27 Des), l07 "pura-pura buta huruf" (30 Des; data BPS 2025: 2,9% usia 15+ belum melek huruf).
+- Alat: `tools/lstill.sh cN t1,t2`, `tools/lrender.sh long/<x>` (antrean /tmp/lq), `tools/lassemble.py long/<x> hasil.mp4 [seed]`. Musik dan efek per bagian di cN/musik.json + sfx.json.
+
+## Suara (25 Des)
+- Tetap Puck. Model utama sekarang `gemini-3.8-flash-lite-tts`, cadangan `gemini-3.8-flash-tts`: tidak pernah menolak naskah, bacaannya pas, kuota gratisnya terpisah. Kemiripan suara dengan Puck lama 0,91-0,94, sama dengan kemiripan antar video lama sendiri.
+- Gaya WAJIB lewat `speech_metadata.style` (sudah di narrate.py). Kalau ditulis di teks, model membacakannya.
+- 3.1 sering menolak (SAFETY) dan kadang menambah kalimat karangan di akhir. Selalu cocokkan kata terakhir ASR dengan naskah.
+- Ejaan suku kata ("Khu, sus") tidak tertangkap ASR: waktunya dicek dari gelombang suara.
+
+## Musik (25 Des)
+- `cerita.py <ep> <nomor>`: kunci, tempo, melodi dan alat musik berubah per nomor supaya antar video tidak seragam. Efek baru: ngorok, tin, toet, tok, petok, letus; `hujan` di musik.json.
+
+## Alat gambar baru (25 Des)
+- `engine3d/barang.js` (`makeBarang(K,C)`): sangkar, timbangan, motor matic, toa, kasur, meja, plang; singkatan `solo`, `ramai`, `di`, `bunyi`, `lama`.
+- Tokoh baru: beo, bimo, wulan, mandor, suami, istri. Ayam bisa pakai `kalung:'AYAM'`.
+- Hati-hati tulisan di gambar: dua kartu "BA" + "BI" berjejer jadi kata lain. Baca semua teks di satu layar sekaligus.
 
 ## Cara menilai
 Bandingkan setelah 3 dan 7 hari: views, engaged/views, share, subscriber. Kalau 5 video cerita pertama tidak mengalahkan rata-rata lama (±2 ribu), evaluasi lagi sebelum lanjut.

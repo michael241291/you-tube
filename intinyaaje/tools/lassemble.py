@@ -6,7 +6,7 @@ H=os.path.abspath(sys.argv[1]);OUT=sys.argv[2];SEED=sys.argv[3] if len(sys.argv)
 sys.path.insert(0,R+'/tools/music');import compose as CP
 run=lambda c:subprocess.run(c,check=True)
 CH=sorted([os.path.basename(p) for p in glob.glob(H+'/c[0-9]')]);ENDS=[json.load(open(f'{H}/{c}/meta.json'))['END'] for c in CH];OFF=[sum(ENDS[:i]) for i in range(len(CH))];TOT=sum(ENDS);n=len(CH)
-fc=''.join(f'[{i}:a]apad=whole_dur={ENDS[i]}[a{i}];' for i in range(n))+''.join(f'[a{i}]' for i in range(n))+f'concat=n={n}:v=0:a=1[o]'
+fc=''.join(f'[{i}:a]apad=whole_dur={ENDS[i]},atrim=0:{ENDS[i]},asetpts=PTS-STARTPTS[a{i}];' for i in range(n))+''.join(f'[a{i}]' for i in range(n))+f'concat=n={n}:v=0:a=1[o]'
 run(['ffmpeg','-v','error','-y',*sum([['-i',f'{H}/{c}/voice.mp3'] for c in CH],[]),'-filter_complex',fc,'-map','[o]','-ar','44100','-b:a','192k',f'{F}/voice.mp3'])
 W=[];tx=[];mu={'bagian':[],'malam':[],'air':[],'hujan':[]};sx=[]
 for i,c in enumerate(CH):
