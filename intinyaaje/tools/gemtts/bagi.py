@@ -9,7 +9,7 @@ def buat(i,j):
     p=f'{V}/{tag}';mark=f'{V}/{tag}.gagal'
     if not os.path.exists(mark):
         os.makedirs(p,exist_ok=True);open(p+'/script.txt','w').write(' '.join(sents[i:j])+'\n')
-        r=subprocess.run(['python3',N,p,mp],capture_output=True,text=True).stdout;print(tag,r.strip().split('\n')[0][:150],flush=True)
+        r=subprocess.run(['python3',N,p,mp],capture_output=True,text=True).stdout;print(tag,r.strip().split('\n')[0][:420],flush=True)
         if os.path.exists(mp): return [mp]
         if ' 429 ' in r: print('KUOTA HABIS');sys.exit(3)
         open(mark,'w').write(r)
