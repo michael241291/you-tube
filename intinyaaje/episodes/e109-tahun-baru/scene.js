@@ -34,7 +34,7 @@ export default async function(K){const {lerp,ez,cl,T,X,W,THREE}=K;const C=makeCe
  sc('loh kok baru',solo(M,karyo,{...E,ex:'senang',talk:1,hL:[-110,560],hR:[110,560],front:'LR'},{hv:1.9}),{ov:di(['kok baru mulai','"KOK BARU MULAI?"','#ffcf3f','#23150f',72])}),
  sc('tiap tahun dia',ramai(M,[[darmi,-.72,1.7,{...E,ex:'senyum',gy:-.6,gx:.6}],[karyo,0,1.95,{...E,ex:'senyum',talk:1}],[rt,.72,1.7,{...E,ex:'senyum',gy:-.6,gx:-.6}]],{hv:4.0})),
  sc('bimo niup',(t,lt)=>{M(bimo);s(bimo,-.15,1.9,{...E,ex:'senang',lean:-.05,hR:[60,470],pR:{k:'terompet',s:1.15,c:'#4e8fd1',a:-.45+.05*Math.sin(t*20)},front:'R',res:1.8},t);kam([.1,1.2,1.9],2.4,0,.02,.1)},{ov:(t,lt)=>{kembang(t,1,{y:200,h:300});bunyi('TOEEET!','#8dff9f',{n:3,d:.6,sz:100})(t,lt)}}),
- sc('terus dia nengok',(t,lt)=>{M(bimo);J.setel(24*60+28);s(bimo,-.44,.7,{...E,y:.25,ex:'kaget',dir:.5,gx:.7,gy:-.5,res:1.4},t);kam([-.05,1.75,-.3],2.7,.03,.03,.05)}),
+ sc('terus dia nengok',(t,lt)=>{M(bimo);J.setel(24*60+28);s(bimo,-.27,.5,{...E,y:.25,ex:'kaget',dir:.5,gx:.7,gy:-.5,res:1.4},t);kam([-.05,1.75,-.3],2.7,.03,.03,.05)}),
  sc('loh kok sudah',(t,lt)=>{M();J.setel(24*60+28);kam([0,2.0,-.94],lerp(1.4,1.1,ez(lt/1)),0,.02,.0)},{ov:lab('00.28?!','#ff6b57','#fff',110)}),
  sc('pak dul nepuk',(t,lt)=>{M(bimo,dul);s(bimo,-.45,1.8,{...E,ex:'curiga',dir:.4,gx:.6,res:1.5},t);s(dul,.42,1.9,{...E,ex:'yakin',talk:t>T('kalau jam')-.1?1:0,dir:-.4,gx:-.5,hL:[-215,560],front:'L',res:1.5},t);kam([0,1.2,1.8],3.1,0,.03,.1)}),
  sc('memang nggak ada yang bisa',(t,lt)=>{M(kt);J.setel(24*60+28);s(kt,-.52,-.5,{em:.65,y:Y+.05,ex:'marah',dir:.4,gx:.5,res:1.5},t);kt.m.material.opacity=cl(lt/.6)*.92;kam([-.12,1.75,-.6],2.5,.02,.03,.05)}),
