@@ -107,5 +107,11 @@ Data 25 Des: e96 5,2 rb dalam 26 jam (87 suka, 5 komentar); e95 2,3 rb; e97 1,9 
 - Tokoh baru: beo, bimo, wulan, mandor, suami, istri. Ayam bisa pakai `kalung:'AYAM'`.
 - Hati-hati tulisan di gambar: dua kartu "BA" + "BI" berjejer jadi kata lain. Baca semua teks di satu layar sekaligus.
 
+## Status 25 Des malam
+- Terjadwal semua: Shorts e103-e109 (27 Des 17:00 s.d. 30 Des 17:00, YouTube + Facebook), video panjang l06 (27 Des 19:00) dan l07 (30 Des 19:00). Berikutnya: Shorts mulai 31 Des 11:30, video panjang Minggu 3 Jan.
+- Data 25 Des 19:53 WIB: e96 6,3 rb (32 jam), e98 2,7 rb (8 jam), e95 2,3 rb, e97 2,3 rb, e99 1,4 rb (3 jam).
+- `tools/tambal.sh <ep-dir> <video> "a-b"`: render ulang beberapa detik saja lalu disambung, suara tetap.
+- Orang duduk/jongkok: badan jangan ditenggelamkan ke lantai (terlihat terpotong). Pakai `duduk:1` di tepi bangku, atau kamera didekatkan sampai kakinya di luar layar.
+
 ## Cara menilai
 Bandingkan setelah 3 dan 7 hari: views, engaged/views, share, subscriber. Kalau 5 video cerita pertama tidak mengalahkan rata-rata lama (±2 ribu), evaluasi lagi sebelum lanjut.
