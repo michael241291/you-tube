@@ -1,6 +1,6 @@
 #!/bin/bash
 # tambal.sh <ep-dir> <video.mp4> "a-b c-d" : render ulang rentang detik, sambung hemat memori, suara tetap. LAND=1 untuk video panjang.
-cd "$(dirname "$0")/.."; d=$1; v=$2; T=$(mktemp -d); X="-c:v libx264 -crf 16 -preset medium -pix_fmt yuv420p -r 30 -threads 2"; N=$(ffprobe -v error -select_streams v -show_entries stream=nb_frames -of csv=p=0 $v)
+cd "$(dirname "$0")/.."; d=$1; v=$2; T=$(mktemp -d); X="-c:v libx264 -crf 20 -preset medium -pix_fmt yuv420p -r 30 -threads 2"; N=$(ffprobe -v error -select_streams v -show_entries stream=nb_frames -of csv=p=0 $v)
 rm -rf $d/fr; prev=0; i=0; : > $T/l.txt
 seg(){ [ $2 -gt $1 ] || return; i=$((i+1)); ffmpeg -v error -y -ss $(python3 -c "print(max(0,($1-.5)/30) if $1 else 0)") -i $v -frames:v $(($2-$1)) -an $X $T/s$i.mp4; echo "file '$T/s$i.mp4'" >> $T/l.txt; }
 for r in $3; do fa=$(python3 -c "print(round(${r%-*}*30))"); fb=$(python3 -c "print(round(${r#*-}*30))"); FROM=$fa TO=$((fb-1)) JPG=1 node engine3d/render.js $d >/dev/null 2>&1
