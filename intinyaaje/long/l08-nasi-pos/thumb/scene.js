@@ -1,0 +1,4 @@
+import {lib} from '/long/l08-nasi-pos/lib.js';
+export default async function(K){const {X,W,H}=K;const L=lib(K);const {Pm,bimo,dul,pos,kam,s,ns,L_}=L;
+ const teks=(s_,x,y,sz,c,r=0)=>{X.save();X.translate(x,y);X.rotate(r);X.font=`900 ${sz}px Poppins`;X.textAlign='center';X.textBaseline='middle';X.lineJoin='round';X.lineWidth=sz*.26;X.strokeStyle='#23150f';X.strokeText(s_,0,0);X.fillStyle=c;X.fillText(s_,0,0);X.restore()};
+ return L.uji([{t0:0,noFlash:true,d3:(t)=>{pos(Pm,'ada',bimo,dul);ns.scale.setScalar(2.1);ns.position.set(0,.53,.85);L.senter([0,3,3.2],[0,.7,.8],14);s(bimo,-1.05,1.35,{ex:'kaget',dir:.4,gx:.7,gy:.4,hR:[230,560],front:'R',em:.62,res:2.2},1);s(dul,1.05,1.35,{ex:'teriak',dir:-.4,gx:-.7,gy:.3,hL:[-150,430],hR:[150,430],front:'LR',em:.62,res:2.2},1);kam([0,1.15,1.1],2.15,0,.05,.1)},ov:()=>{teks('JANGAN DIMAKAN!',W/2,150,165,'#ffcf3f',-.02)}}],120)}

@@ -113,5 +113,32 @@ Data 25 Des: e96 5,2 rb dalam 26 jam (87 suka, 5 komentar); e95 2,3 rb; e97 1,9 
 - `tools/tambal.sh <ep-dir> <video> "a-b"`: render ulang beberapa detik saja lalu disambung, suara tetap.
 - Orang duduk/jongkok: badan jangan ditenggelamkan ke lantai (terlihat terpotong). Pakai `duduk:1` di tepi bangku, atau kamera didekatkan sampai kakinya di luar layar.
 
+## Pelajaran 29 Des: 20 detik pertama yang menentukan
+- Data 28 Des 19:47 WIB: e99 kunci pintu 7,7 rb; e96 jam ronda 6,8 rb; e103 gentong 4,0 rb; e98 bakwan 3,7 rb; e101 nasi 2,7 rb; e97 ayam 2,7 rb; e95 2,4 rb; e102 2,1 rb; e100 ember 1,9 rb. Rata-rata ±3,8 rb, gaya lama 1,0-1,4 rb. l06 1,6 rb dalam 24 jam. Subscriber 189 jadi 226 (23-28 Des).
+- Retensi di detik ke-20: e96 0,90; e97/e98/e101 0,86-0,87; e99 0,80; e95 0,74; e100 0,57. Setelah detik ke-30 kurvanya datar dan di atas 75-90% video sejenis. Jadi yang diperbaiki pembukanya, bukan tengahnya.
+- Pembuka yang menang: SATU keanehan, lalu percobaan yang gagal berulang dengan angka jelas (dikunci satu, dikunci dua, tetap hilang). Pembuka yang kalah: menyebut daftar kejadian.
+- e110-e117 dan l08 sudah pakai pola ini. Bandingkan retensi detik ke-20 setelah tayang.
+- Facebook tiga Reels terakhir cuma 215-327 tayangan, sebabnya belum diketahui. Pantau.
+
+## Jadwal 31 Des - 3 Jan
+| Slot WIB | Episode | Ilmu |
+|---|---|---|
+| 31 Des 11:30 | e110 sandal | (hiburan) |
+| 31 Des 17:00 | e111 petasan | petasan gagal meletus jangan didekati |
+| 1 Jan 11:30 | e112 surat gorengan | (hiburan) |
+| 1 Jan 17:00 | e113 pecah kaca | genset di dalam rumah, gas CO |
+| 2 Jan 11:30 | e114 tokek | arti suara tokek |
+| 2 Jan 17:00 | e115 pisang | jalan bolong tertutup air |
+| 3 Jan 11:30 | e116 HP Pak RT | WhatsApp perangkat tertaut |
+| 3 Jan 17:00 | e117 nasi pos | pancingan l08 |
+| 3 Jan 19:00 | l08 nasi bungkus di pos ronda | (panjang) |
+
+## Alat baru 29 Des
+- `engine3d/set.js` `makeSet(K)`: semua alat + latar siap pakai (G/Gm gang, Te/Tm teras, Ps/Pg/Pm pos, Wr warung, Mk/Mm muka rumah, Rs/Rm ruang).
+- `engine3d/barang2.js`: sandal, nasi bungkus, perahu kertas, kaleng perahu, pisang, genset, mobil bak, gerobak sol, komputer, layar chat, kertas.
+- `long/l08-nasi-pos/lib.js`: `pos(BG,'ada'|'miring'|'rapi'|'')`, `lihat`, `ngumpet` (pagar), `jam`, `tong`, dan `uji(S, t=>menit)` supaya jam dinding cocok dengan cerita.
+- Ekspresi yang tidak ada bikin muka kosong. Menangis = `haru`. Sekarang konsol memberi peringatan.
+- Kaki close-up: y tokoh .06, kamera y .10, kemiringan .14.
+
 ## Cara menilai
 Bandingkan setelah 3 dan 7 hari: views, engaged/views, share, subscriber. Kalau 5 video cerita pertama tidak mengalahkan rata-rata lama (±2 ribu), evaluasi lagi sebelum lanjut.
