@@ -1,0 +1,1 @@
+cd /home/claude/you-tube/intinyaaje; d=${L:-long/l06-meteran-mbah}/$1; rm -rf $d/st; rm -f /tmp/m.jpg; LAND=1 node engine3d/render.js $d $2 2>&1|grep -E "^E|Error|done|^C"; cd $d/st; montage $(ls -v s_*.png) -tile 5x -geometry 600x338+3+3 -quality 88 /tmp/m.jpg

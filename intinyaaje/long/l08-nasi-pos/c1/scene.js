@@ -1,0 +1,23 @@
+import {lib} from '/long/l08-nasi-pos/lib.js';
+export default async function(K){const {lerp,ez,cl,T,X,W,H}=K;const L=lib(K);const {kam,sc,lab,s,solo,ramai,di,di2,Pm,Gm,Wm,lari,bimo,dul,rt,darmi,yati,karyo,sumi,pos,lihat,ngumpet,jam,E,ns,Y,asap}=L;
+ const masak=(D,o={})=>ramai(Wm,D,{hv:2.7,cy:1.3,...o});
+ const S=[
+ sc(0,lari(Gm,darmi,0,{hR:[150,470],pR:{k:'wajan',s:1.1},front:'R'},2.6)),
+ sc('bu yati bawa',lari(Gm,yati,0,{hL:[-70,540],hR:[70,540],pR:{k:'telur',s:1.1},front:'LR'},1.5,-1)),
+ sc('pak rt berdiri',(t,lt)=>{Gm(rt,karyo);const b=t>T('matanya ke jam')-.1;s(karyo,lerp(-3,3,(lt*.3)%1),1.0,{...E,ex:'takut',walk:t*16,dir:.6,res:1.2},t);s(rt,0,1.8,{...E,ex:'takut',sweat:1,gx:b?.8:0,gy:b?-.6:0,hL:[-88,640],hR:[88,640],front:'LR',res:1.8},t);kam([.3,1.2,1.8],2.5,0,.03,.1)},{ov:(t,lt)=>{const a=T('matanya ke jam');if(t>a-.05)jam(80,{x:1430,y:400,r:210})(t,t-a+.05)}}),
+ sc('masih sempat',solo(Gm,rt,{...E,ex:'teriak',talk:1,hL:[-190,380],hR:[190,380],front:'LR'},{hv:1.9}),{ov:di(['empat puluh menit','40 MENIT LAGI','#ff6b57','#fff',100])}),
+ sc('bimo ngeluarin dompet',solo(Gm,bimo,{...E,ex:'normal',gy:.6,hL:[-60,560],hR:[60,560],pR:{k:'uang',s:.9},front:'LR'},{hv:2.0})),
+ sc('saya ganti aja',(t,lt)=>{Gm(bimo,darmi,rt);s(rt,lerp(-2.6,2.6,(lt*.33+.1)%1),.9,{...E,ex:'takut',walk:t*16,dir:.6,res:1.2},t);s(darmi,lerp(2.6,-2.6,(lt*.36+.3)%1),1.1,{...E,ex:'takut',walk:t*16,dir:-.6,res:1.2,hL:[-120,480],pL:{k:'wajan',s:.9},front:'L'},t);const q=t<T('nggak ada yang jawab')-.1;s(bimo,0,1.8,{...E,ex:q?'takut':'curiga',talk:q?1:0,gx:.7*Math.sin(t*3),hR:[120,500],pR:{k:'uang',s:.9},front:'R',res:1.7},t);kam([0,1.2,1.6],lerp(2.7,2.4,ez(lt/3)),0,.03,.1)},{ov:di(['berapa sih','BERAPA SIH?'],['nggak ada yang jawab','...','#23150f','#fff',120])}),
+ sc('nasinya ditanak',(t,lt)=>{masak([[darmi,-.6,1.6,{...E,ex:'yakin',gy:.5,hR:[120,540],pR:{k:'panci',s:1.0},front:'R'}],[yati,.65,1.6,{...E,ex:'yakin',gy:.5,hR:[120,540+18*Math.sin(t*9)],pR:{k:'wajan',s:1.0},front:'R'}]])(t,lt)},{ov:(t,lt)=>{asap(870,430,t,{n:5,h:260,r:20,a:.5,v:.5,c:'#fff'});di(['telurnya didadar','TELUR DADAR','#ffcf3f','#23150f',90])(t,lt)}}),
+ sc('sambalnya harus',solo(Wm,darmi,{...E,ex:'yakin',talk:1,hR:[150,330],front:'R'},{hv:1.9}),{ov:lab('SAMBAL HARUS DIPISAH','#ff6b57','#fff',86)}),
+ sc('dia nggak kuat',solo(Wm,darmi,{...E,ex:'senyum',talk:1},{hv:1.8,hv2:1.6})),
+ sc('dia siapa bu',(t,lt)=>{Wm(bimo,darmi);s(darmi,.65,1.5,{...E,ex:'normal',gy:.5,hL:[-60,560],hR:[60,560],pR:{k:'nasibks',s:.8},front:'LR',res:1.6},t);s(bimo,-.6,1.7,{...E,ex:'curiga',talk:1,dir:.5,gx:.7,res:1.7},t);kam([-.1,1.25,1.6],2.4,0,.03,.1)},{ov:lab('DIA SIAPA?')}),
+ sc('bu darmi berhenti',solo(Wm,darmi,{...E,ex:'sedih',gx:-.3,gy:.5,hL:[-60,560],hR:[60,560],pR:{k:'nasibks',s:.8},front:'LR'},{hv:1.9,hv2:1.6})),
+ sc('terus pura-pura',solo(Wm,darmi,(t)=>({...E,ex:'silau',nod:.12*Math.abs(Math.sin(t*9)),hR:[40,430],front:'R'}),{hv:1.8}),{ov:L.bunyi('UHUK','#fff',{n:2,d:.5,sz:90})}),
+ sc('jam dua kurang',(t,lt)=>{const b=t>T('nasinya ditaruh lagi')-.2;pos(Pm,b?'ada':'',darmi);const u=ez(cl((t-T('nasinya ditaruh lagi'))/.8));if(b)ns.position.y=Y+.5*(1-u);s(darmi,-.75,1.4,{...E,ex:'normal',dir:.5,gx:.7,gy:.5,hR:[200,b?560:520],pR:b?null:{k:'nasibks',s:.95},front:'R',res:1.7},t);kam([-.1,1.05,1.0],lerp(2.7,2.2,ez(lt/4)),0,.07,.1)},{ov:di(['jam dua kurang','01.50'],['tempat yang sama persis','HARUS SAMA PERSIS','#ffcf3f','#23150f',84])}),
+ sc('terus satu gang',(t,lt)=>{const u=ez(cl(lt/.6));ngumpet([[karyo,-1.75,{}],[yati,-1.05,{}],[rt,-.35,{y:-.05}],[bimo,.35,{ex:'takut'}],[dul,1.05,{y:-.05}],[darmi,1.75,{}]].map(([c,x,q])=>[c,x,{...q,y:lerp(-1.2,q.y??-.12,u)}]),t);kam([0,1.25,1.6],2.6,0,.04,.1)},{ov:lab('NGUMPET','#4e8fd1','#fff',110)}),
+ sc('di balik pagar',(t,lt)=>{ngumpet([[bimo,-.42,{ex:'curiga',talk:1,dir:.5,gx:.7}],[dul,.42,{ex:'normal',dir:-.2,y:-.05}]],t);kam([0,1.3,1.6],2.0,0,.03,.1)}),
+ sc('ini buat siapa',(t,lt)=>{ngumpet([[bimo,-.42,{ex:'curiga',talk:1,dir:.5,gx:.7}],[dul,.42,{ex:'normal',dir:-.2,y:-.05}]],t);kam([-.2,1.3,1.6],1.7,0,.03,.1)}),
+ sc('pak dul garuk-garuk',(t,lt)=>{ngumpet([[bimo,-.42,{ex:'curiga',dir:.4,gx:.6}],[dul,.42,{ex:'normal',gx:.7,y:-.05,dir:.2,hR:[120,430+14*Math.sin(t*16)]}]],t);kam([.2,1.3,1.6],1.8,0,.03,.1)}),
+ sc('sudah sembilan tahun',(t,lt)=>{ngumpet([[bimo,-.42,{ex:'takut',dir:.4,gx:.6}],[dul,.42,{ex:'curiga',talk:1,gx:-.7,y:-.05,dir:-.5}]],t);kam([.05,1.3,1.6],lerp(2.0,1.7,ez(lt/3)),0,.03,.1)},{ov:di(['sudah sembilan tahun','SUDAH 9 TAHUN','#ff6b57','#fff',100],['nggak ada yang pernah','NGGAK ADA YANG PERNAH LIHAT','#8d5bb5','#fff',76])}),
+ ];return L.uji(S,t=>t<T('jam dua kurang')?80:110)}
