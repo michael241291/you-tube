@@ -84,7 +84,7 @@ Video teratas: "Kenapa Ada Orang yang Rajin Nyiramin Pohon Mangga Tetangga?" 19,
 
 Data 25 Des: e96 5,2 rb dalam 26 jam (87 suka, 5 komentar); e95 2,3 rb; e97 1,9 rb dalam 20 jam; e98 1 rb dalam 2 jam. Pembanding gaya lama: 1,0-1,8 rb setelah 3-5 hari.
 
-## Video panjang cerita kampung (mulai 27 Des, Minggu + Rabu 19:00 WIB)
+## Video panjang cerita kampung (mulai 27 Des; sejak 2 Jan: Minggu, Rabu, Jumat 19:00 WIB)
 - Alasan: video panjang penjelasan kita cuma 300-an views. Cerita kampung panjang channel lain (@lorongsebelas, @konon) 0,7-3,1 juta.
 - Satu cerita utuh 1.000-1.200 kata, 8 bagian internal c0..c7, 8-9 menit. Bagian tidak pernah ditampilkan ke penonton.
 - Susunan: teka-teki di kalimat pertama; tiap bagian satu petunjuk yang masuk akal; alasan sebenarnya terbuka di sekitar 60%; bagian paling haru di 80%; semua petunjuk kecil dibayar di akhir; baris terakhir lucu atau hangat.
@@ -139,6 +139,32 @@ Data 25 Des: e96 5,2 rb dalam 26 jam (87 suka, 5 komentar); e95 2,3 rb; e97 1,9 
 - `long/l08-nasi-pos/lib.js`: `pos(BG,'ada'|'miring'|'rapi'|'')`, `lihat`, `ngumpet` (pagar), `jam`, `tong`, dan `uji(S, t=>menit)` supaya jam dinding cocok dengan cerita.
 - Ekspresi yang tidak ada bikin muka kosong. Menangis = `haru`. Sekarang konsol memberi peringatan.
 - Kaki close-up: y tokoh .06, kamera y .10, kemiringan .14.
+
+## Pelajaran 1 Jan 2027: situasi sosial menang
+- Data 1 Jan 19:51 WIB: e108 amplop kunci 27,5 rb (terbaik sepanjang channel, banyak ditonton ulang; detik terakhir masih 0,69); e99 7,8 rb; e96 6,8 rb; e103 4,7 rb; e98 3,7 rb; e109 3,1 rb; e111 2,7 rb; e110 1,9 rb; e112 1,8 rb (8 jam). Subscriber 259, tambah sekitar 8 per hari.
+- e108 menang karena situasinya dikenal semua orang (kondangan), bendanya misterius, dan akhirnya lucu sekaligus bikin malu. Cerita baru condong ke kondangan, arisan, utang, tetangga, tupperware.
+- Video panjang: l06 meteran 3,7 rb views, sekitar 102 jam tonton, rata-rata 4,5 dari 9 menit. l07 buta huruf 151 views (masih terlalu sedikit buat dinilai).
+- Syarat iklan YouTube untuk pendaftar baru mulai 1 Feb 2027: 1.000 subscriber + 8.000 jam tonton setahun, atau 20 juta views Shorts 90 hari. Tahap awal tetap 500 subscriber + 3.000 jam atau 3 juta views Shorts. Jalur jam tonton lewat video panjang lebih masuk akal.
+- Video panjang naik jadi 3 per minggu (2 Jan): Minggu, Rabu, Jumat 19:00 WIB. Shorts tetap 2 per hari.
+
+## Jadwal 4 - 6 Jan
+| Slot WIB | Episode | Ilmu |
+|---|---|---|
+| 4 Jan 11:30 | e118 arisan | (hiburan) |
+| 4 Jan 17:00 | e119 ditagih | kontak darurat bukan penjamin (SEOJK 19/2023, OJK 157) |
+| 5 Jan 11:30 | e120 salah kondangan | (hiburan) |
+| 5 Jan 17:00 | e121 tagihan air | uji kloset bocor pakai pewarna 15 menit |
+| 6 Jan 11:30 | e122 kotak makan | (hiburan) |
+| 6 Jan 17:00 | e123 amplop 41 | pancingan l09 |
+| 6 Jan 19:00 | l09 amplop kunci | (panjang) |
+
+## Alat baru 2 Jan
+- `engine3d/set2.js` `makeSet2(K)`: set.js + pelaminan (N), kotak amplop, kursi kondangan, kunci 2D/lensa, amplop, lemari banyak pintu (`pintu(n)`), gudang balai (`Gd`), kamar mandi (`Km_`), meteran air, kloset, kotak makan, hiasan dinding (`hias`).
+- `long/l09-amplop-kunci/lib.js`: `dekat`, `pin`, `coba`, `kunciMasuk`, `duit`, `kamarKosong`.
+- `tools/waktu.py <dir> .4 .85`: detik contoh per adegan untuk still. `tools/rr.sh`: render yang lanjut sendiri kalau browser mati.
+- MEMORI 8 GB: `align.py` butuh 3 GB. Jangan jalankan bareng dua render + still. Render yang browsernya mati dulu tetap jadi video beku (kejadian di e118), makanya QC 36 gambar wajib.
+- Duduk di kursi: tokoh z harus 0,4 di depan kursi, kalau kurang dudukan kursinya memotong perut.
+- Baju putih polos (#fffaf0) silau di layar lebar, pakai #f1e4cd.
 
 ## Cara menilai
 Bandingkan setelah 3 dan 7 hari: views, engaged/views, share, subscriber. Kalau 5 video cerita pertama tidak mengalahkan rata-rata lama (±2 ribu), evaluasi lagi sebelum lanjut.
