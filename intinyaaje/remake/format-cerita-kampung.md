@@ -158,6 +158,8 @@ Data 25 Des: e96 5,2 rb dalam 26 jam (87 suka, 5 komentar); e95 2,3 rb; e97 1,9 
 | 6 Jan 17:00 | e123 amplop 41 | pancingan l09 |
 | 6 Jan 19:00 | l09 amplop kunci | (panjang) |
 
+Semua sudah terjadwal (dicek 2 Jan pagi). Berikutnya: Shorts mulai 7 Jan 11:30, video panjang Jumat 8 Jan 19:00 lalu Minggu 10 Jan 19:00.
+
 ## Alat baru 2 Jan
 - `engine3d/set2.js` `makeSet2(K)`: set.js + pelaminan (N), kotak amplop, kursi kondangan, kunci 2D/lensa, amplop, lemari banyak pintu (`pintu(n)`), gudang balai (`Gd`), kamar mandi (`Km_`), meteran air, kloset, kotak makan, hiasan dinding (`hias`).
 - `long/l09-amplop-kunci/lib.js`: `dekat`, `pin`, `coba`, `kunciMasuk`, `duit`, `kamarKosong`.
