@@ -175,3 +175,28 @@ Semua sudah terjadwal (dicek 2 Jan pagi). Berikutnya: Shorts mulai 7 Jan 11:30, 
 
 ## Cara menilai
 Bandingkan setelah 3 dan 7 hari: views, engaged/views, share, subscriber. Kalau 5 video cerita pertama tidak mengalahkan rata-rata lama (±2 ribu), evaluasi lagi sebelum lanjut.
+
+## Analisa peluang 2 Jan 2027
+Angka (Zernio/YouTube Analytics, hanya penonton yang login; 31 Des ke atas masih bisa direvisi):
+- Umur 13-17: 30% (20 Nov-22 Des) jadi 42,5% (sejak 23 Des). Perempuan 38% jadi 56,5%. l06: 49% umur 13-17, 76% perempuan. e99: 48% dan 68%. Cerita ronda (e96) kebalikannya: 65% laki-laki.
+- Nilai tengah views Shorts: 1.541 (18 video lama) jadi 2.682 (17 video cerita). Slot 17:00 (2.731) di atas 11:30 (2.020), tapi sampelnya baru 8-9 video per slot.
+- 10-30 Des: 123.947 views, 15 share, 15 komentar, 1.175 suka. Orang menonton, tapi tidak mengirim ke siapa pun.
+- Malaysia turun dari ±13% jadi ±4% views.
+- Pencarian YouTube "cerita sekolah animasi lucu" sebulan terakhir: Refaditziy "Nilai 20 Ngumpet di Dasar Tas" 13,0 jt dalam 19 hari (43 detik, 698 rb subscriber); Dhot Design "Terompet Tahun Lama" 10 bagian, tiap bagian 8,9-14,7 jt (24,3 jt subscriber); Animasi Zuko 6,2 jt dari channel 23 rb subscriber.
+- Video cerita Ramadan berbahasa Indonesia sebulan terakhir hampir kosong (paling tinggi 70 rb). Belum tentu kosong nanti: orang baru mulai upload mendekati puasa.
+- Yang BELUM dicek: 7 channel cerita kampung lain (pengambilan datanya tidak diizinkan), sumber trafik, rasio ditonton/digeser.
+
+Keputusan:
+1. Cerita sekolah: 1 dari tiap 3 Shorts mulai 4 Jan. Kelas Bu Tini di SMP Tunas Kampung (Ucup, Doni, Sari, Putri). Jangan pakai nama Bimo di sekolah (Animasi Kita punya Bimo). Nilai jelek disembunyikan, ulangan dadakan, utang kantin sudah dipakai channel lain.
+2. Tokoh perempuan jadi pemeran utama lebih sering (Sari, Putri, Wulan, Bu Tini, Bu Darmi), bukan cuma Pak Dul dan Pak RT.
+3. Setiap naskah harus lolos satu tes: "video ini bakal dikirim ke siapa, dan dia bakal bilang apa?" Kalau tidak ada jawabannya, ganti ide.
+4. Cerita bersambung pendek 2-3 Shorts yang masing-masing tetap selesai sendiri, diuji setelah 7 Jan.
+5. Ramadan 1448 H diperkirakan mulai 8 Feb 2027 (pemerintah menunggu sidang isbat): stok cerita tarawih, sahur, takjil, mudik mulai dibuat akhir Januari. Cerita pertama tayang sekitar 1 Feb.
+6. Ukur: sesudah 48 jam bandingkan e124/e125 dengan nilai tengah 2.682, share, komentar, umur, dan retensi detik ke-20.
+
+Jadwal baru: e124 jawab bakso Sen 4 Jan 17:00, e125 minta dihukum Sel 5 Jan 17:00. e119 (nagih utang) geser ke Kam 7 Jan 11:30, e121 (meteran air) ke Kam 7 Jan 17:00.
+
+## Alat sekolah (2 Jan)
+- `engine3d/set3.js` `makeSet3(K)`: KD (kelas, papan tulis, `kelasD().papan.tulis(f)`), KB (kelas belakang), `bangku()` + `kelas(Cs,bk,p,t,{kol,dx,naik})`, Lp (lapangan), Pr (pagar + SD), Gb(buka,...) gerbang, tokoh `S3.ucup/doni/sari/putri/tini/adik/sd(i)/murid(i)`. Pola baju `seragam` + `rok`; properti `tas`, `tempat`, `lipat`.
+- Tangan melambai: x tangan ±250 supaya keluar dari kepala. Satu orang: cy kamera ±1,0 supaya mulut tidak ketutup subtitle.
+- `LANJUT=1 bash tools/cerita.sh <ep>` melanjutkan render yang terputus.
