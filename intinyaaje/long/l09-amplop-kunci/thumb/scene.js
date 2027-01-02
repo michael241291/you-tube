@@ -1,0 +1,4 @@
+import {lib} from '/long/l09-amplop-kunci/lib.js';
+export default async function(K){const {X,W,H}=K;const L=lib(K);const {Gg,lem,bimo,dul,kam,s,kc}=L;
+ const teks=(s_,x,y,sz,c,r=0)=>{X.save();X.translate(x,y);X.rotate(r);X.font=`900 ${sz}px Poppins`;X.textAlign='center';X.textBaseline='middle';X.lineJoin='round';X.lineWidth=sz*.26;X.strokeStyle='#23150f';X.strokeText(s_,0,0);X.fillStyle=c;X.fillText(s_,0,0);X.restore()};
+ return L.uji([{t0:0,noFlash:true,d3:(t)=>{Gg(2,1,bimo,dul);lem.reset();s(bimo,-1.28,.35,{ex:'kaget',dir:.4,gx:.7,hR:[150,430],hL:[-150,430],front:'LR',em:.65,res:2.2},1);s(dul,1.30,.35,{ex:'teriak',dir:-.4,gx:-.7,hL:[-150,430],hR:[150,430],front:'LR',em:.65,res:2.2},1);kam([0,1.32,-.2],2.15,0,.03,.1)},ov:()=>{X.save();X.shadowColor='rgba(0,0,0,.6)';X.shadowBlur=40;kc(X,W/2,590,.22,2.15,'8','#ffcf3f');X.restore();teks('INI BUKA APA?',W/2,135,170,'#ffcf3f',-.02)}}],120)}
