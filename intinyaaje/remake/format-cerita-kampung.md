@@ -160,6 +160,11 @@ Data 25 Des: e96 5,2 rb dalam 26 jam (87 suka, 5 komentar); e95 2,3 rb; e97 1,9 
 
 Semua sudah terjadwal (dicek 2 Jan pagi). Berikutnya: Shorts mulai 7 Jan 11:30, video panjang Jumat 8 Jan 19:00 lalu Minggu 10 Jan 19:00.
 
+## Video panjang di Facebook (mulai 3 Jan)
+- Diuji 2 Jan: Buffer menerima video 8 menit, 156-232 MB, lewat URL media.zernio.com. Jadwalkan dengan metadata facebook type `post` (bukan reel), 20:00 WIB di hari yang sama.
+- l08 terjadwal 3 Jan 20:00. l09 masih DRAF di Buffer (id 6b388a775491fab350897c10, 6 Jan 20:00) karena batas 10 antrean: ubah ke terjadwal begitu ada slot kosong (edit_post saveToDraft false, customScheduled).
+- Setelah l08 tayang: cek muncul utuh dan mendatar, lalu bandingkan tayangannya dengan Shorts.
+
 ## Alat baru 2 Jan
 - `engine3d/set2.js` `makeSet2(K)`: set.js + pelaminan (N), kotak amplop, kursi kondangan, kunci 2D/lensa, amplop, lemari banyak pintu (`pintu(n)`), gudang balai (`Gd`), kamar mandi (`Km_`), meteran air, kloset, kotak makan, hiasan dinding (`hias`).
 - `long/l09-amplop-kunci/lib.js`: `dekat`, `pin`, `coba`, `kunciMasuk`, `duit`, `kamarKosong`.
