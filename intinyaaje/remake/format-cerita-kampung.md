@@ -200,3 +200,7 @@ Jadwal baru: e124 jawab bakso Sen 4 Jan 17:00, e125 minta dihukum Sel 5 Jan 17:0
 - `engine3d/set3.js` `makeSet3(K)`: KD (kelas, papan tulis, `kelasD().papan.tulis(f)`), KB (kelas belakang), `bangku()` + `kelas(Cs,bk,p,t,{kol,dx,naik})`, Lp (lapangan), Pr (pagar + SD), Gb(buka,...) gerbang, tokoh `S3.ucup/doni/sari/putri/tini/adik/sd(i)/murid(i)`. Pola baju `seragam` + `rok`; properti `tas`, `tempat`, `lipat`.
 - Tangan melambai: x tangan ±250 supaya keluar dari kepala. Satu orang: cy kamera ±1,0 supaya mulut tidak ketutup subtitle.
 - `LANJUT=1 bash tools/cerita.sh <ep>` melanjutkan render yang terputus.
+
+## Status 2 Jan siang
+- YouTube terjadwal: e124 4 Jan 17:00 (6b389631598acb863a7bcb24), e125 5 Jan 17:00 (6b3896ce09f55cf87183ef13), e119 7 Jan 11:30, e121 7 Jan 17:00. Jadi Shorts yang masih kosong mulai Jumat 8 Jan 11:30.
+- Facebook: e124 dan e125 terjadwal. Masih DRAF karena batas 10 antrean, ubah ke terjadwal begitu ada slot: l09 6b388a775491fab350897c10 (6 Jan 20:00), e119 6b383b844ded4d9c91384ecb (7 Jan 11:30), e121 6b3829365491fab350639881 (7 Jan 17:00).
